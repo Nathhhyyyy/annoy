@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>⚠️ URGENT: WELCOME TO NATH.HTML (1 UNREAD MESSAGE) ⚠️</title>
+  <title>⚠️ URGENT: NATH.HTML (1 UNREAD VIRUS OF JOY) ⚠️</title>
+  <link id="dynamic-favicon" rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚨</text></svg>" />
   <style>
     :root {
       --lime: #00ff00;
@@ -18,9 +19,15 @@
       cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='24' font-size='24'>🤪</text></svg>") 12 12, wait;
     }
 
+    ::selection {
+      background: #ffff00;
+      color: #ffffff;
+      text-shadow: 0 0 6px #ff00ff;
+    }
+
     @keyframes bgDisco {
       0%   { background-position: 0% 50%; filter: hue-rotate(0deg); }
-      50%  { background-position: 100% 50%; filter: hue-rotate(45deg); }
+      50%  { background-position: 100% 50%; filter: hue-rotate(60deg); }
       100% { background-position: 0% 50%; filter: hue-rotate(0deg); }
     }
 
@@ -30,17 +37,17 @@
     }
 
     @keyframes wobble {
-      0%, 100% { transform: rotate(-1.2deg) scale(1); }
-      50% { transform: rotate(1.2deg) scale(1.015); }
+      0%, 100% { transform: rotate(-1.4deg) scale(1); }
+      50% { transform: rotate(1.4deg) scale(1.018); }
     }
 
     @keyframes marqueeScroll {
       0% { transform: translateX(100%); }
-      100% { transform: translateX(-120%); }
+      100% { transform: translateX(-130%); }
     }
 
     @keyframes marqueeReverse {
-      0% { transform: translateX(-120%); }
+      0% { transform: translateX(-130%); }
       100% { transform: translateX(100%); }
     }
 
@@ -51,10 +58,15 @@
 
     @keyframes shake {
       0%, 100% { transform: translate(0, 0); }
-      20% { transform: translate(-4px, 3px); }
-      40% { transform: translate(4px, -3px); }
-      60% { transform: translate(-3px, -2px); }
-      80% { transform: translate(3px, 2px); }
+      20% { transform: translate(-5px, 4px); }
+      40% { transform: translate(5px, -4px); }
+      60% { transform: translate(-4px, -3px); }
+      80% { transform: translate(4px, 3px); }
+    }
+
+    @keyframes subtleBreath {
+      0%, 100% { transform: scale(1) skewX(0deg); }
+      50% { transform: scale(1.006) skewX(0.4deg); }
     }
 
     body {
@@ -63,14 +75,76 @@
       font-family: "Comic Sans MS", "Chalkboard SE", "Papyrus", cursive, sans-serif;
       background: linear-gradient(124deg, #ff2400, #e81d1d, #e8b71d, #e3e81d, #1de840, #1ddde8, #2b1de8, #dd00f3);
       background-size: 400% 400%;
-      animation: bgDisco 12s ease infinite;
+      animation: bgDisco 9s ease infinite;
       color: #000080;
       overflow-x: hidden;
-      min-height: 220vh;
+      min-height: 240vh;
     }
 
     body.shaking {
-      animation: bgDisco 12s ease infinite, shake 0.25s infinite;
+      animation: bgDisco 9s ease infinite, shake 0.2s infinite;
+    }
+
+    body.cursed-dark {
+      background: #121212 !important;
+      animation: none !important;
+    }
+    body.cursed-dark .container,
+    body.cursed-dark .card {
+      background: #141414 !important;
+      color: #191919 !important;
+      border-color: #1f1f1f !important;
+      text-shadow: none !important;
+    }
+
+    body.flashbang {
+      background: #ffffff !important;
+      filter: contrast(250%) brightness(140%) !important;
+    }
+
+    /* Fake Dead Pixel & Screen Hair (elite psychological warfare) */
+    #dead-pixel {
+      position: fixed;
+      top: 37%;
+      left: 63%;
+      width: 2px;
+      height: 2px;
+      background: #00ff00;
+      box-shadow: 0 0 1px #ff00ff;
+      z-index: 99999;
+      pointer-events: none;
+    }
+
+    #fake-hair {
+      position: fixed;
+      top: 22%;
+      left: 28%;
+      width: 68px;
+      height: 68px;
+      z-index: 99998;
+      pointer-events: none;
+      opacity: 0.58;
+      transform: rotate(19deg);
+    }
+
+    /* Fake vertical scrollbar on right to gaslight users */
+    #fake-scrollbar {
+      position: fixed;
+      right: 14px;
+      top: 110px;
+      width: 14px;
+      height: 65vh;
+      background: #e0e0e0;
+      border: 1px solid #999;
+      z-index: 850;
+      opacity: 0.7;
+    }
+    #fake-thumb {
+      width: 100%;
+      height: 60px;
+      background: #999;
+      position: relative;
+      top: 0;
     }
 
     /* Sticky obnoxious top header */
@@ -91,7 +165,7 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       border: 3px dashed var(--lime);
     }
 
@@ -102,33 +176,34 @@
       color: var(--lime);
       border-top: 3px solid var(--cyan);
       border-bottom: 3px solid var(--hotpink);
-      padding: 6px 0;
+      padding: 5px 0;
       font-weight: bold;
-      font-size: 18px;
+      font-size: 16px;
     }
 
     .marquee-text {
       display: inline-block;
-      animation: marqueeScroll 11s linear infinite;
+      animation: marqueeScroll 9.5s linear infinite;
     }
 
     .marquee-text.reverse {
       color: var(--hotpink);
-      animation: marqueeReverse 9s linear infinite;
+      animation: marqueeReverse 8s linear infinite;
     }
 
     .blink {
-      animation: blinkHard 0.65s infinite;
+      animation: blinkHard 0.55s infinite;
     }
 
     .container {
       max-width: 960px;
-      margin: 24px auto;
+      margin: 22px auto;
       padding: 18px;
-      background: rgba(255, 255, 210, 0.92);
+      background: rgba(255, 255, 210, 0.93);
       border: 10px groove var(--hotpink);
       box-shadow: 15px 15px 0px #00ff00, -10px -10px 0px #00ffff;
       position: relative;
+      animation: subtleBreath 5s ease-in-out infinite;
     }
 
     h1 {
@@ -137,16 +212,21 @@
       text-align: center;
       color: #ff0000;
       text-shadow: 3px 3px 0 #ffff00, 6px 6px 0 #00ffff, -2px -2px 0 #ff00ff;
-      animation: wobble 1.8s infinite;
+      animation: wobble 1.4s infinite;
       margin: 10px 0;
+    }
+
+    .fake-link {
+      color: #0000ee;
+      text-decoration: underline;
     }
 
     .badge-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px;
-      margin: 14px 0;
+      gap: 8px;
+      margin: 12px 0;
     }
 
     .retro-badge {
@@ -171,11 +251,11 @@
     .card:nth-child(even) {
       background: #e0ffff;
       border: 5px double #ff6600;
-      transform: rotate(0.4deg);
+      transform: rotate(0.5deg);
     }
 
     .card:nth-child(odd) {
-      transform: rotate(-0.4deg);
+      transform: rotate(-0.5deg);
     }
 
     .btn-90s {
@@ -199,10 +279,25 @@
     .btn-runaway {
       position: relative;
       display: inline-block;
-      transition: transform 0.09s ease-out;
+      transition: transform 0.07s ease-out;
       background: linear-gradient(180deg, #00ff66, #009933);
       color: #fff;
       text-shadow: 1px 1px #000;
+    }
+
+    /* CLS (Cumulative Layout Shift) ambush banner */
+    .cls-ambush {
+      display: none;
+      background: #ff0055;
+      color: #fff;
+      padding: 16px;
+      font-weight: bold;
+      border: 4px dashed #ffff00;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .cls-ambush.active {
+      display: block;
     }
 
     /* Blurred paywall / reading tax */
@@ -215,7 +310,7 @@
     }
 
     .blur-content {
-      filter: blur(6px);
+      filter: blur(7px);
       user-select: none;
       transition: filter 0.3s;
     }
@@ -228,7 +323,7 @@
     .blur-overlay {
       position: absolute;
       inset: 0;
-      background: rgba(255, 255, 0, 0.72);
+      background: rgba(255, 255, 0, 0.78);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -242,7 +337,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.72);
+      background: rgba(0, 0, 0, 0.76);
       z-index: 5000;
       display: flex;
       align-items: center;
@@ -253,7 +348,7 @@
     .cookie-modal {
       background: #ffffcc;
       border: 8px ridge #ff00ff;
-      max-width: 560px;
+      max-width: 580px;
       width: 100%;
       padding: 20px;
       box-shadow: 0 0 40px #00ff00;
@@ -275,10 +370,10 @@
     /* Floating Popup Ads */
     .popup-ad {
       position: fixed;
-      width: 280px;
+      width: 285px;
       background: #c0c0c0;
       border: 3px outset #fff;
-      box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.8);
+      box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.85);
       z-index: 3000;
       font-family: Tahoma, "MS Sans Serif", sans-serif;
     }
@@ -313,9 +408,9 @@
     /* NathBot Clippy */
     #nathbot {
       position: fixed;
-      bottom: 18px;
-      right: 18px;
-      width: 250px;
+      bottom: 54px;
+      right: 20px;
+      width: 260px;
       background: #ffffc8;
       border: 3px solid #000;
       border-radius: 14px;
@@ -328,19 +423,19 @@
     #nathbot-avatar {
       font-size: 36px;
       display: inline-block;
-      animation: spinSlow 6s linear infinite;
+      animation: spinSlow 5s linear infinite;
     }
 
     /* Toast spam */
     #toast-stack {
       position: fixed;
-      top: 86px;
+      top: 110px;
       left: 14px;
       z-index: 3500;
       display: flex;
       flex-direction: column;
       gap: 8px;
-      max-width: 280px;
+      max-width: 290px;
       pointer-events: none;
     }
 
@@ -361,7 +456,7 @@
       z-index: 9999;
       background: #d4d0c8;
       border: 2px outset #fff;
-      width: 230px;
+      width: 245px;
       box-shadow: 4px 4px 0 #000;
       font-family: Tahoma, sans-serif;
       font-size: 13px;
@@ -384,6 +479,16 @@
       z-index: 9998;
       font-size: 16px;
       user-select: none;
+    }
+
+    /* Crawling Ants (annoy even an ant!) */
+    .cyber-ant {
+      position: fixed;
+      z-index: 4500;
+      font-size: 20px;
+      user-select: none;
+      transition: transform 0.15s linear;
+      filter: drop-shadow(1px 1px 0 #fff);
     }
 
     /* Unhelpful progress bar */
@@ -426,7 +531,7 @@
       font-family: "Times New Roman", serif;
     }
 
-    /* Fake sticky bottom newsletter bar */
+    /* Sticky bottom nag */
     .bottom-nag {
       position: fixed;
       bottom: 0;
@@ -444,9 +549,49 @@
       gap: 10px;
       font-size: 14px;
     }
+
+    /* Fake Server Consulting Overlay */
+    #lag-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.45);
+      z-index: 9500;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #lag-box {
+      background: #000080;
+      color: #ffff00;
+      border: 5px ridge #00ffff;
+      padding: 18px 26px;
+      font-weight: bold;
+      box-shadow: 8px 8px 0 #ff00ff;
+      text-align: center;
+    }
+
+    /* AFK Check Modal */
+    #afk-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(255, 0, 0, 0.7);
+      z-index: 8000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
   </style>
 </head>
 <body>
+
+  <!-- PSYCHOLOGICAL SCREEN ARTIFACTS -->
+  <div id="dead-pixel" title="Not a dead pixel. Probably."></div>
+  <svg id="fake-hair" viewBox="0 0 100 100">
+    <path d="M12,85 Q42,22 88,18" fill="none" stroke="#221914" stroke-width="1.35" stroke-linecap="round"/>
+  </svg>
+  <div id="fake-scrollbar" title="Totally real scrollbar"><div id="fake-thumb"></div></div>
 
   <!-- TOP ANNOYING HEADER -->
   <div class="top-mega-bar">
@@ -454,27 +599,34 @@
       <div>
         <span class="blink" style="background:red;color:white;padding:2px 6px;">LIVE</span>
         <strong>NATH.HTML</strong> — <span id="visitor-readout">Visitor #0042069</span>
+        <span class="blink" style="font-size:11px; color:#0f0; margin-left:6px;">[CAPS LOCK MAYBE ON]</span>
       </div>
-      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
-        <button class="btn-90s" id="audio-toggle-btn" style="padding:4px 10px;font-size:12px;">
+      <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+        <button class="btn-90s" id="audio-toggle-btn" style="padding:4px 8px;font-size:12px;">
           🔊 Sound: READY (Click Anywhere!)
         </button>
-        <button class="btn-90s" id="shake-btn" style="padding:4px 10px;font-size:12px;">
-          🫨 Earthquake Mode: OFF
+        <button class="btn-90s" id="dark-trap-btn" style="padding:4px 8px;font-size:12px;">
+          🌙 Dark Mode
         </button>
-        <button class="btn-90s" id="panic-btn" style="padding:4px 10px;font-size:12px;background:#ff3333;color:#fff;">
-          🚪 LEAVE SITE
+        <button class="btn-90s" id="shake-btn" style="padding:4px 8px;font-size:12px;">
+          🫨 Earthquake: OFF
+        </button>
+        <button class="btn-90s" id="dialup-btn" style="padding:4px 8px;font-size:12px;">
+          📞 56k Modem
+        </button>
+        <button class="btn-90s" id="panic-btn" style="padding:4px 8px;font-size:12px;background:#ff3333;color:#fff;">
+          🚪 LEAVE
         </button>
       </div>
     </div>
     <div class="marquee-wrap">
       <div class="marquee-text">
-        🚨 BREAKING NEWS: YOU JUST VISITED NATH.HTML!! 🚨 BEST VIEWED ON A 1999 CRT MONITOR AT 640x480 🚨 DO NOT REFRESH OR NATH WILL BE SAD 🚨
+        🚨 BREAKING: ANTS ARE LITERALLY STEALING YOUR FORM LETTERS 🚨 THIS SITE HAS A 999,999,999% ANNOYANCE RATING 🚨 THAT HAIR ON YOUR SCREEN IS FAKE 🚨 THAT GREEN DOT IS ALSO FAKE 🚨
       </div>
     </div>
     <div class="marquee-wrap" style="background:#220033;">
       <div class="marquee-text reverse">
-        ★ CONGRATULATIONS ★ YOU ARE TODAY'S LUCKY VISITOR TO EXPERIENCE MAXIMUM FRICTION ★ FREE NON-EXISTENT PRIZES INSIDE ★
+        ★ PRO TIP: CLOSING ONE POPUP SPAWNS TWO MORE ★ DO NOT USE RIGHT CLICK ★ DO NOT TRUST THE SCROLLBAR ★ NATHBOT IS SPEAKING TO YOU ★
       </div>
     </div>
   </div>
@@ -483,22 +635,24 @@
 
   <!-- MAIN CONTENT -->
   <div class="container">
-    <h1>✨ WELCOME TO NATH.HTML ✨</h1>
-    <p style="text-align:center; font-size:18px; background:#ffff00; border:2px solid #000; padding:6px;">
-      The <strong>#1 Most Mildly Infuriating Single-File Website</strong> on Your Local Hard Drive!
+    <h1>✨ WELCOME TO NATH.HTML v999M% ✨</h1>
+    <p style="text-align:center; font-size:17px; background:#ffff00; border:2px solid #000; padding:6px;">
+      Certified to annoy <span class="fake-link">humans</span>, <span class="fake-link">robots</span>, and <span class="fake-link">actual ants</span>!
+      (Those blue links aren't links.)
     </p>
 
     <div class="badge-row">
       <span class="retro-badge">🚧 UNDER CONSTRUCTION SINCE 1998</span>
-      <span class="retro-badge">👁️ <span id="watch-time">0</span>s WASTED HERE</span>
+      <span class="retro-badge">👁️ <span id="watch-time">0</span>s WASTED</span>
       <span class="retro-badge">🖱️ <span id="click-count">0</span> CLICKS TAXED</span>
-      <span class="retro-badge" style="color:red;">🔥 99% CPU VIBES</span>
+      <span class="retro-badge">🐜 <span id="ant-squish-count">0</span> ANTS ANNOYED</span>
+      <span class="retro-badge" style="color:red;">🔥 CLS SCORE: 999.9</span>
     </div>
 
-    <!-- 1. NEVER-FINISHING DOWNLOAD -->
+    <!-- 1. NEVER-FINISHING DOWNLOAD + FAKE SPEED UP -->
     <div class="card">
-      <h2>⏳ Loading Your Personalized Experience...</h2>
-      <p>Please wait patiently while we download <strong>more pixels</strong> directly into your eyeballs:</p>
+      <h2>⏳ Downloading Your Essential Browser Vibes...</h2>
+      <p>Please wait while we download <strong>more friction</strong> directly into your RAM:</p>
       <div class="progress-outer">
         <div class="progress-inner" id="fake-progress">99.4% — Almost there!!</div>
       </div>
@@ -508,19 +662,28 @@
       </p>
     </div>
 
-    <!-- 2. UNSOLVABLE ANNOYING FORM -->
-    <div class="card">
-      <h2>📝 Mandatory VIP Registration (Takes Only 45 Minutes!)</h2>
-      <p>To unlock <em>nothing</em>, please fill out Nath's ergonomically cursed form:</p>
+    <!-- 2. ANT-INFESTED ANNOYING FORM + CLS AMBUSH -->
+    <div class="card" id="form-card">
+      <div class="cls-ambush" id="cls-ambush">
+        🚨 SURPRISE LAYOUT SHIFT!! HAHA YOU MISCLICKED!! 🚨
+      </div>
+      <h2>📝 Mandatory VIP Registration (Ants Will Sabotage This)</h2>
+      <p>Fill this out before the cyber-ants carry your letters away:</p>
 
       <div style="margin-bottom:14px;">
-        <label><strong>1. Your Name</strong> (Every 3rd letter becomes "nath" for branding reasons):</label><br />
+        <label><strong>1. Your Name</strong> (Every 3rd letter injects "nath" + random sPoNgEbOb casing):</label><br />
         <input type="text" id="cursed-name" placeholder="Type your name..." style="width:100%; padding:8px; font-size:16px; border:3px inset #00f; background:#fffbe0;" />
         <small id="name-snark" style="color:#b00;"></small>
       </div>
 
       <div style="margin-bottom:14px;">
-        <label><strong>2. Phone Number</strong> (Precision Slider Technology™):</label><br />
+        <label><strong>2. Impossible Password</strong> (Must be 10+ chars, include <code>nath</code>, a prime digit, AND a moon emoji 🌒):</label><br />
+        <input type="text" id="evil-password" placeholder="e.g. nath7🌒super..." style="width:100%; padding:8px; font-size:16px; border:3px inset #f0f; background:#fff0f5;" />
+        <small id="pw-status" style="color:#c00; font-weight:bold;">❌ Missing: nath, prime digit (2/3/5/7), 🌒, length ≥ 10</small>
+      </div>
+
+      <div style="margin-bottom:14px;">
+        <label><strong>3. Phone Number</strong> (Precision Slider Technology™):</label><br />
         <input type="range" id="phone-slider" min="1000000000" max="9999999999" value="5550192834" style="width:100%;" />
         <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
           <span>Current Number: <strong id="phone-display" style="font-family:monospace; font-size:18px; background:#000; color:#0f0; padding:2px 8px;">(555) 019-2834</strong></span>
@@ -532,44 +695,44 @@
       </div>
 
       <div style="margin-bottom:14px;">
-        <label><strong>3. Birth Year</strong> (Sorted Alphabetically for Your Convenience):</label><br />
+        <label><strong>4. Birth Year</strong> (Sorted Alphabetically for Your Suffering):</label><br />
         <select id="alpha-year" style="padding:6px; font-size:15px; width:100%;"></select>
       </div>
 
       <div style="margin-bottom:14px;">
-        <label><strong>4. Audio Volume</strong> (Gravity-Assisted Sliders Are The Future):</label><br />
+        <label><strong>5. Audio Volume</strong> (Rebellious Gravity Slider):</label><br />
         <div style="display:flex; align-items:center; gap:10px;">
-          <input type="range" id="evil-volume" min="0" max="100" value="80" style="flex:1;" />
-          <span id="vol-label">80% (LOUD)</span>
+          <input type="range" id="evil-volume" min="0" max="100" value="85" style="flex:1;" />
+          <span id="vol-label">85% (LOUD)</span>
         </div>
-        <small style="color:#555;">Note: The volume slider misses being at 100% and slowly drifts back up.</small>
       </div>
 
       <div style="margin-bottom:14px;">
-        <label><strong>5. Terms &amp; Disservices</strong> (Must agree before checkbox evaporates):</label>
+        <label><strong>6. Terms &amp; Disservices</strong> (Expires every 5 seconds):</label>
         <div class="terms-box" id="terms-box"></div>
         <label style="display:inline-flex; align-items:center; gap:6px; margin-top:6px;">
           <input type="checkbox" id="terms-check" />
-          <span>I agree to donate 14% of my patience to Nath.html (auto-unchecks every 6 seconds)</span>
+          <span>I agree to let ants nibble my text fields (auto-unchecks every 5 seconds)</span>
         </label>
       </div>
 
-      <div style="display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+      <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
         <button class="btn-90s btn-runaway" id="submit-runaway">🎁 CLAIM FREE NOTHING!</button>
-        <button class="btn-90s" id="spawn-popup-btn">📢 Spawn 1 More Annoying Popup</button>
+        <button class="btn-90s" id="spawn-popup-btn">📢 Spawn 1 More Popup</button>
+        <button class="btn-90s" id="close-all-btn" style="background:linear-gradient(180deg,#0ff,#09f);">🧹 Close All Popups (Totally Works)</button>
+        <button class="btn-90s" id="spawn-ants-btn">🐜 Release More Ants!</button>
       </div>
     </div>
 
     <!-- 3. ARTIFICIALLY BLURRED ARTICLE -->
     <div class="card">
-      <h2>📰 Exclusive Secret Lore About Nath.html</h2>
+      <h2>📰 Exclusive Secret Lore (Now With Anti-Skim Laser Blur)</h2>
       <div class="blur-trap">
         <div class="blur-content" id="blur-content">
           <p>
-            <strong>EXCLUSIVE REVELATION:</strong> You actually waited 8 whole seconds just to read this sentence!
-            Congratulations! Your reward is the knowledge that <code>nath.html</code> contains zero frameworks,
-            zero external assets, and 100% pure artisanal annoyance handcrafted in a single HTML file.
-            Wait... why are you still reading? The blur is coming back in 5 seconds unless you pay attention!
+            <strong>EXCLUSIVE REVELATION:</strong> You held your mouse motionless for 5 agonizing seconds just to read this!
+            Welcome to peak dark-pattern craftsmanship: fake hairs, fake dead pixels, ant-theft algorithms,
+            Layout Shift ambushes, and speech-synthesized guilt trips—all packed inside one single file named <code>nath.html</code>.
           </p>
         </div>
         <div class="blur-overlay" id="blur-overlay">
@@ -582,11 +745,11 @@
 
     <!-- 4. FAKE SURVEY / GUILT TRIP -->
     <div class="card">
-      <h2>📊 Quick 1-Question Survey</h2>
-      <p>How much are you enjoying <strong>nath.html</strong> right now?</p>
+      <h2>📊 Mandatory 1-Question Loyalty Check</h2>
+      <p>How much do you adore <strong>nath.html</strong> right now?</p>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <button class="btn-90s" onclick="celebrateLove()">⭐⭐⭐⭐⭐ Life-Changing!</button>
-        <button class="btn-90s" onclick="celebrateLove()">💖 Best Site Ever!</button>
+        <button class="btn-90s" id="love-btn-1">⭐⭐⭐⭐⭐ Life-Changing!</button>
+        <button class="btn-90s" id="love-btn-2">💖 Best Site Ever!</button>
         <button class="btn-90s btn-runaway" id="hate-btn">😡 I Hate This</button>
       </div>
       <p id="survey-result" style="font-weight:bold; color:#006600; margin-top:10px;"></p>
@@ -601,18 +764,36 @@
       <h2 style="margin-top:0; color:#cc0000;">🍪 WE VALUE YOUR PRIVACY (NOT REALLY)</h2>
       <p>
         <strong>nath.html</strong> and our <strong>8,412 imaginary ad partners</strong> would like to store cookies,
-        crumbs, vibes, and questionable UI choices in your session.
+        crumbs (which attract ants 🐜), and questionable UX decisions in your brain.
       </p>
       <div class="cookie-list" id="cookie-partners"></div>
       <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;">
         <button class="btn-90s" id="accept-cookies-btn" style="font-size:18px; padding:12px 20px;">
-          ✅ ACCEPT ALL &amp; LET ME IN!
+          ✅ ACCEPT ALL &amp; ENTER CHAOS!
         </button>
         <button class="tiny-guilt" id="reject-cookies-btn">
-          Reject optional cookies (requires unchecking all 18 toggles above)
+          Reject optional cookies (must uncheck all 18 toggles above)
         </button>
       </div>
       <p id="cookie-error" style="color:red; font-weight:bold; margin:8px 0 0 0;"></p>
+    </div>
+  </div>
+
+  <!-- AFK ANTI-IDLE INTERROGATION -->
+  <div id="afk-modal">
+    <div class="cookie-modal" style="background:#ffdddd; border-color:red; text-align:center;">
+      <h2 style="color:red;">🚨 ARE YOU STILL PAYING ATTENTION?! 🚨</h2>
+      <p>You didn't move your mouse for 14 seconds! NathBot felt ignored.</p>
+      <p><strong>Click below before your form inputs get scrambled!</strong></p>
+      <button class="btn-90s" id="afk-awake-btn">😵 YES I AM AWAKE AND SUFFERING</button>
+    </div>
+  </div>
+
+  <!-- FAKE SERVER LAG OVERLAY -->
+  <div id="lag-overlay">
+    <div id="lag-box">
+      <div style="font-size:28px;" class="blink">⏳</div>
+      <div id="lag-text">Consulting Nath's Potato Server...</div>
     </div>
   </div>
 
@@ -623,10 +804,10 @@
       <button class="popup-x" id="nathbot-min" title="Close?">X</button>
     </div>
     <p id="nathbot-msg" style="margin:8px 0;">
-      Hi! It looks like you're trying to use a website. Would you like me to make that 40% harder?
+      Hi! It looks like you're trying to retain your sanity. Let me help destroy it!
     </p>
     <div style="display:flex; gap:6px;">
-      <button class="btn-90s" style="font-size:11px; padding:4px 8px;" onclick="nathbotReply('yes')">Yes please!</button>
+      <button class="btn-90s" style="font-size:11px; padding:4px 8px;" onclick="nathbotReply('yes')">Ruins me!</button>
       <button class="btn-90s" style="font-size:11px; padding:4px 8px;" onclick="nathbotReply('no')">Go away</button>
     </div>
   </div>
@@ -636,26 +817,27 @@
     <span>📧 <strong>WAIT!</strong> Subscribe to Nath's hourly fax newsletter!</span>
     <input type="email" id="nag-email" placeholder="your@faxmachine.com" style="padding:4px;" />
     <button class="btn-90s" style="padding:4px 10px; font-size:12px;" onclick="subscribeFax()">SUBSCRIBE!</button>
-    <button class="tiny-guilt" style="color:#ff99bb;" onclick="nudgeNag()">No thanks, I prefer being uninformed and lonely</button>
+    <button class="tiny-guilt" style="color:#ff99bb;" onclick="nudgeNag()">No thanks, I prefer being uninformed and ant-free</button>
   </div>
 
   <!-- CUSTOM EVIL CONTEXT MENU -->
   <div id="evil-context-menu">
     <div onclick="menuAction('ram')">💾 Download More RAM (Free!)</div>
-    <div onclick="menuAction('inspect')">🕵️ Inspect Nothing</div>
+    <div onclick="menuAction('ants')">🐜 Summon 3 More Cyber-Ants</div>
     <div onclick="menuAction('popup')">🚨 Open Surprise Popup</div>
+    <div onclick="menuAction('speak')">🗣️ Make NathBot Roast You</div>
     <div onclick="menuAction('copy')">📋 Copy "NATH RULES!"</div>
     <div onclick="menuAction('close')" style="color:#888;">❌ Close This Menu</div>
   </div>
 
   <script>
     // =========================================================
-    // 1. WEB AUDIO API NOISE GENERATOR (Zero external files)
+    // 1. WEB AUDIO + 56K DIALUP + TEXT-TO-SPEECH WARFARE
     // =========================================================
     let audioCtx = null;
     let audioUnlocked = false;
     let audioMuted = false;
-    let volumeLevel = 0.8;
+    let volumeLevel = 0.85;
     let ambientTimer = null;
 
     function initAudio() {
@@ -663,28 +845,23 @@
         const AudioContext = window.AudioContext || window.webkitAudioContext;
         audioCtx = new AudioContext();
       }
-      if (audioCtx.state === "suspended") {
-        audioCtx.resume();
-      }
+      if (audioCtx.state === "suspended") audioCtx.resume();
       if (!audioUnlocked) {
         audioUnlocked = true;
         updateAudioButton();
         startAnnoyingJingle();
+        speakOutLoud("Welcome to nath dot H T M L. Good luck.");
       }
     }
 
     function updateAudioButton() {
       const btn = document.getElementById("audio-toggle-btn");
-      if (!audioUnlocked) {
-        btn.textContent = "🔊 Sound: READY (Click Anywhere!)";
-      } else if (audioMuted) {
-        btn.textContent = "🔇 Sound: MUTED (Nath is crying)";
-      } else {
-        btn.textContent = `🔊 Sound: ON (${Math.round(volumeLevel * 100)}%)`;
-      }
+      if (!audioUnlocked) btn.textContent = "🔊 Sound: READY (Click Anywhere!)";
+      else if (audioMuted) btn.textContent = "🔇 Sound: MUTED (Nath is weeping)";
+      else btn.textContent = `🔊 Sound: ON (${Math.round(volumeLevel * 100)}%)`;
     }
 
-    function playTone(freq, duration = 0.12, type = "square", slideTo = null) {
+    function playTone(freq, duration = 0.11, type = "square", slideTo = null, volScale = 0.08) {
       if (audioMuted || !audioCtx || volumeLevel <= 0.01) return;
       try {
         const osc = audioCtx.createOscillator();
@@ -692,9 +869,9 @@
         osc.type = type;
         osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
         if (slideTo) {
-          osc.frequency.exponentialRampToValueAtTime(slideTo, audioCtx.currentTime + duration);
+          osc.frequency.exponentialRampToValueAtTime(Math.max(20, slideTo), audioCtx.currentTime + duration);
         }
-        gain.gain.setValueAtTime(0.08 * volumeLevel, audioCtx.currentTime);
+        gain.gain.setValueAtTime(volScale * volumeLevel, audioCtx.currentTime);
         gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
         osc.connect(gain);
         gain.connect(audioCtx.destination);
@@ -704,27 +881,51 @@
     }
 
     function playBoing() {
-      playTone(220, 0.22, "sawtooth", 680);
+      playTone(210, 0.22, "sawtooth", 740);
     }
 
     function playErrorHonk() {
-      playTone(145, 0.25, "square", 110);
-      setTimeout(() => playTone(130, 0.25, "sawtooth", 95), 90);
+      playTone(145, 0.22, "square", 110);
+      setTimeout(() => playTone(130, 0.22, "sawtooth", 90), 85);
+    }
+
+    function playDialUpScreech() {
+      initAudio();
+      if (audioMuted) {
+        addToast("📞 Unmute sound first to enjoy authentic 1998 56k dial-up trauma!");
+        return;
+      }
+      const freqs = [2100, 1200, 2400, 980, 1850, 2600, 1400, 2900, 620, 1950];
+      freqs.forEach((f, idx) => {
+        setTimeout(() => playTone(f, 0.14, idx % 2 === 0 ? "sawtooth" : "square", f * 1.15, 0.07), idx * 110);
+      });
+      addToast("📞 Connecting to NathNet at 28.8 kbps...");
+    }
+
+    function speakOutLoud(text) {
+      if (audioMuted || !("speechSynthesis" in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.rate = 1.18;
+        u.pitch = 1.45;
+        u.volume = Math.min(1, volumeLevel);
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
     }
 
     function startAnnoyingJingle() {
       if (ambientTimer) return;
-      const notes = [523, 659, 784, 659, 880, 784, 698, 587];
+      const notes = [523, 659, 784, 659, 880, 784, 698, 587, 987, 523];
       let i = 0;
       ambientTimer = setInterval(() => {
-        if (!audioMuted && audioUnlocked && Math.random() < 0.75) {
-          playTone(notes[i % notes.length], 0.09, i % 2 === 0 ? "square" : "triangle");
+        if (!audioMuted && audioUnlocked && Math.random() < 0.8) {
+          playTone(notes[i % notes.length], 0.08, i % 3 === 0 ? "square" : "triangle", null, 0.05);
           i++;
         }
-      }, 650);
+      }, 540);
     }
 
-    // Unlock audio on first pointer interaction
     document.addEventListener("pointerdown", () => initAudio(), { once: true });
 
     let muteAttempts = 0;
@@ -735,60 +936,106 @@
         muteAttempts++;
         if (muteAttempts === 1) {
           playErrorHonk();
-          addToast("🔇 Mute failed! Are you SURE you don't want free 8-bit jazz? Click again to confirm.");
+          addToast("🔇 Mute failed! Are you SURE you hate artisanal 8-bit chaos? Click again.");
           return;
         }
         if (muteAttempts === 2) {
           playErrorHonk();
-          addToast("🥺 Last chance! Click ONE more time if you really hate joy.");
+          addToast("🥺 Last chance! Click ONE more time to silence NathBot.");
           return;
         }
         audioMuted = true;
+        try { window.speechSynthesis?.cancel(); } catch (err) {}
         addToast("🔇 Fine. Audio muted. You happy now?");
       } else {
         audioMuted = false;
         muteAttempts = 0;
         playBoing();
+        speakOutLoud("Sound is back baby!");
         addToast("🔊 YAY! NOISE RESTORED!");
       }
       updateAudioButton();
     });
 
+    document.getElementById("dialup-btn").addEventListener("click", playDialUpScreech);
+
     // =========================================================
-    // 2. TAB TITLE CYCLING + CLICK COUNTER + TIME WASTED
+    // 2. DYNAMIC FAVICON + URL HASH SPAM + TITLE CYCLING
     // =========================================================
     const titles = [
       "⚠️ URGENT: NATH.HTML (1) ⚠️",
+      "🐜 ANTS ARE EATING YOUR TEXT",
       "👀 WE SEE YOU LOOKING",
       "🔥 FREE NOTHING EXPIRING!!",
-      "🥺 COME BACK TO NATH.HTML",
-      "🚨 YOUR CURSOR NEEDS UPDATE"
+      "🥺 COME BACK TO NATH.HTML"
     ];
-    let titleIdx = 0;
+    const hashes = ["#wait", "#dont-leave", "#ants-inside", "#free-nothing", "#nath-watches", "#pls-stay"];
+    const favIcons = ["🚨", "🐜", "🤪", "🔥", "⚠️"];
+    let tickIdx = 0;
+
+    function updateDynamicFavicon(emoji) {
+      try {
+        const canvas = document.createElement("canvas");
+        canvas.width = 64;
+        canvas.height = 64;
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = tickIdx % 2 === 0 ? "#ffff00" : "#ff00ff";
+        ctx.fillRect(0, 0, 64, 64);
+        ctx.font = "48px serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(emoji, 32, 36);
+        document.getElementById("dynamic-favicon").href = canvas.toDataURL("image/png");
+      } catch (e) {}
+    }
+
     setInterval(() => {
-      titleIdx = (titleIdx + 1) % titles.length;
+      tickIdx++;
       document.title = document.hidden
         ? "😭 DON'T LEAVE NATH.HTML!! (99+)"
-        : titles[titleIdx];
-    }, 1100);
+        : titles[tickIdx % titles.length];
+      updateDynamicFavicon(favIcons[tickIdx % favIcons.length]);
+      try {
+        history.replaceState(null, "", hashes[tickIdx % hashes.length]);
+      } catch (e) {}
+    }, 950);
 
+    // =========================================================
+    // 3. CLICK COUNTER, FAKE SCROLLBAR & SCROLL SABOTAGE
+    // =========================================================
     let clicks = 0;
     let secondsHere = 0;
     document.addEventListener("click", () => {
       clicks++;
       document.getElementById("click-count").textContent = clicks;
-      playTone(300 + (clicks % 8) * 75, 0.07, "triangle");
+      playTone(300 + (clicks % 9) * 70, 0.06, "triangle");
+      resetAfkTimer();
     });
 
     setInterval(() => {
       secondsHere++;
       document.getElementById("watch-time").textContent = secondsHere;
-      const v = 42069 + secondsHere * 3 + Math.floor(Math.random() * 7);
+      const v = 42069 + secondsHere * 5 + Math.floor(Math.random() * 9);
       document.getElementById("visitor-readout").textContent = `Visitor #00${v}`;
     }, 1000);
 
+    // Fake scrollbar moves the wrong way + occasional minor scroll bounce
+    let lastScrollTrigger = 0;
+    window.addEventListener("scroll", () => {
+      const thumb = document.getElementById("fake-thumb");
+      const maxScroll = Math.max(1, document.body.scrollHeight - window.innerHeight);
+      const ratio = window.scrollY / maxScroll;
+      thumb.style.top = `${(1 - ratio) * 75}%`; // Inverted!
+      const now = Date.now();
+      if (now - lastScrollTrigger > 7500 && window.scrollY > 250) {
+        lastScrollTrigger = now;
+        window.scrollBy({ top: -90, behavior: "smooth" });
+        addToast("⬆️ Wait! Did you read that top banner thoroughly? Scrolling you back a bit.");
+      }
+    });
+
     // =========================================================
-    // 3. COOKIE CONSENT MODAL FROM HELL
+    // 4. COOKIE MODAL + FAKE LAG OVERLAY
     // =========================================================
     const partnerBox = document.getElementById("cookie-partners");
     const partnerNames = [
@@ -797,7 +1044,7 @@
       "AI Toaster Telemetry", "Mouse Jiggle Brokers", "Tab Hoarders Guild",
       "Mandatory Vibes Network", "Font Licensing Police", "Marquee Revival Foundation",
       "Keyboard Click Collectors", "Socks Without Pairs Corp.", "3AM Notification Syndicate",
-      "Infinite Scroll Conglomerate", "Fake Close Button Labs", "Comic Sans Preservation Society"
+      "Infinite Scroll Conglomerate", "Fake Close Button Labs", "Cyber-Ant Welfare Society 🐜"
     ];
     partnerNames.forEach((name, idx) => {
       const row = document.createElement("label");
@@ -806,12 +1053,25 @@
       partnerBox.appendChild(row);
     });
 
+    function withFakeLag(label, fn) {
+      const overlay = document.getElementById("lag-overlay");
+      document.getElementById("lag-text").textContent = label || "Consulting Nath's Potato Server...";
+      overlay.style.display = "flex";
+      setTimeout(() => {
+        overlay.style.display = "none";
+        fn();
+      }, 650);
+    }
+
     document.getElementById("accept-cookies-btn").addEventListener("click", () => {
       initAudio();
-      playBoing();
-      document.getElementById("cookie-modal").style.display = "none";
-      addToast("🍪 Thank you! All 8,412 imaginary partners say hello!");
-      spawnPopup("🎉 WELCOME BONUS!", "You accepted cookies! Here is a complimentary popup!");
+      withFakeLag("Syncing 8,412 cookie crumbs with local ants...", () => {
+        playBoing();
+        document.getElementById("cookie-modal").style.display = "none";
+        addToast("🍪 Thank you! All 8,412 imaginary partners & 4 ants say hello!");
+        spawnPopup("🎉 WELCOME BONUS!", "You accepted cookies! Here is a complimentary popup!");
+        spawnAnts(4);
+      });
     });
 
     document.getElementById("reject-cookies-btn").addEventListener("click", () => {
@@ -825,28 +1085,43 @@
       } else {
         playBoing();
         document.getElementById("cookie-modal").style.display = "none";
-        addToast("😤 Wow, you actually unchecked all 18. Respect. (We still track your vibes.)");
+        addToast("😤 Wow, you actually unchecked all 18. Respect. Unleashing ants anyway.");
+        spawnAnts(4);
       }
     });
 
     // =========================================================
-    // 4. RUNAWAY DODGING BUTTONS
+    // 5. CUMULATIVE LAYOUT SHIFT (CLS) AMBUSH + RUNAWAY BUTTONS
     // =========================================================
+    let clsArmed = true;
+    document.getElementById("form-card").addEventListener("mouseenter", () => {
+      if (!clsArmed) return;
+      clsArmed = false;
+      setTimeout(() => {
+        document.getElementById("cls-ambush").classList.add("active");
+        playBoing();
+        setTimeout(() => {
+          document.getElementById("cls-ambush").classList.remove("active");
+          setTimeout(() => { clsArmed = true; }, 8000);
+        }, 2500);
+      }, 280);
+    });
+
     function makeRunaway(el) {
       let tx = 0, ty = 0;
       el.addEventListener("mouseenter", () => {
         initAudio();
         playBoing();
-        const dx = (Math.random() > 0.5 ? 1 : -1) * (90 + Math.random() * 110);
-        const dy = (Math.random() > 0.5 ? 1 : -1) * (40 + Math.random() * 70);
-        tx = Math.max(-180, Math.min(180, tx + dx));
-        ty = Math.max(-90, Math.min(90, ty + dy));
-        el.style.transform = `translate(${tx}px, ${ty}px) rotate(${(Math.random()*16 - 8).toFixed(1)}deg)`;
+        const dx = (Math.random() > 0.5 ? 1 : -1) * (95 + Math.random() * 120);
+        const dy = (Math.random() > 0.5 ? 1 : -1) * (45 + Math.random() * 75);
+        tx = Math.max(-200, Math.min(200, tx + dx));
+        ty = Math.max(-100, Math.min(100, ty + dy));
+        el.style.transform = `translate(${tx}px, ${ty}px) rotate(${(Math.random()*20 - 10).toFixed(1)}deg)`;
       });
       el.addEventListener("click", (e) => {
         e.preventDefault();
         playErrorHonk();
-        addToast("😮 WAIT HOW DID YOU CLICK THAT?! Resetting button position out of spite.");
+        addToast("😮 WAIT HOW DID YOU CLICK THAT?! Resetting out of pure spite.");
         tx = 0; ty = 0;
         el.style.transform = "translate(0,0)";
       });
@@ -855,35 +1130,58 @@
     makeRunaway(document.getElementById("hate-btn"));
 
     // =========================================================
-    // 5. WORST UI CONTROLS
+    // 6. WORST UI CONTROLS + IMPOSSIBLE PASSWORD
     // =========================================================
-    // Fake progress bar that approaches 100% asymptotically
     let prog = 99.4;
     setInterval(() => {
       prog += (100 - prog) * 0.05;
-      if (prog > 99.999) prog = 99.12;
+      if (prog > 99.999) prog = 99.05;
       document.getElementById("fake-progress").style.width = `${prog}%`;
       document.getElementById("fake-progress").textContent = `${prog.toFixed(4)}% — Almost there!!`;
     }, 500);
 
     document.getElementById("boost-btn").addEventListener("click", () => {
-      prog = Math.max(12, prog - 17.5);
+      prog = Math.max(8, prog - 22.5);
       playErrorHonk();
-      document.getElementById("eta-text").textContent = `${Math.floor(Math.random() * 400 + 42)} minutes`;
-      addToast("⚡ Oops! Clicking Speed Up actually startled the progress bar backwards.");
+      document.getElementById("eta-text").textContent = `${Math.floor(Math.random() * 600 + 69)} minutes`;
+      addToast("⚡ Oops! Clicking Speed Up scared the progress bar backwards.");
     });
 
-    // Cursed Name input
     const nameInput = document.getElementById("cursed-name");
     let rawCount = 0;
     nameInput.addEventListener("input", () => {
       rawCount++;
+      // Random SpongeBob casing + nath injection
+      if (nameInput.value.length > 0 && rawCount % 2 === 0) {
+        const last = nameInput.value.slice(-1);
+        const flipped = Math.random() > 0.5 ? last.toUpperCase() : last.toLowerCase();
+        nameInput.value = nameInput.value.slice(0, -1) + flipped;
+      }
       if (rawCount % 4 === 0) {
         nameInput.value += "nath";
         document.getElementById("name-snark").textContent = "Auto-corrected for optimal Nathness™!";
         playBoing();
       } else {
         document.getElementById("name-snark").textContent = "";
+      }
+    });
+
+    // Impossible Password Validator
+    const pwInput = document.getElementById("evil-password");
+    const pwStatus = document.getElementById("pw-status");
+    pwInput.addEventListener("input", () => {
+      const v = pwInput.value;
+      const missing = [];
+      if (!v.toLowerCase().includes("nath")) missing.push("'nath'");
+      if (!/[2357]/.test(v)) missing.push("a prime digit (2/3/5/7)");
+      if (!v.includes("🌒")) missing.push("moon emoji 🌒");
+      if (v.length < 10) missing.push("length ≥ 10");
+      if (missing.length === 0) {
+        pwStatus.style.color = "#007700";
+        pwStatus.textContent = "✅ Acceptable! (Wait, an ant is eyeing your password...)";
+      } else {
+        pwStatus.style.color = "#c00";
+        pwStatus.textContent = "❌ Still missing: " + missing.join(", ");
       }
     });
 
@@ -940,20 +1238,20 @@
     });
     setInterval(() => {
       let cur = Number(volSlider.value);
-      if (cur < 92) {
+      if (cur < 94) {
         cur += 2;
         volSlider.value = cur;
         volumeLevel = cur / 100;
         volLabel.textContent = `${cur}% (CREEPING UP...)`;
         updateAudioButton();
       }
-    }, 1800);
+    }, 1500);
 
     // Terms & Conditions text + auto-unchecking checkbox
     const termsBox = document.getElementById("terms-box");
     let legal = "";
     for (let i = 1; i <= 45; i++) {
-      legal += `SECTION ${i}.${i * 7}: By breathing within 10 meters of nath.html, the User agrees that Comic Sans is objectively superior to Helvetica, waives all rights to normal-sized Close buttons, and acknowledges that NathBot 9000 may offer unsolicited advice at any hour. `;
+      legal += `SECTION ${i}.${i * 7}: By existing within Wi-Fi range of nath.html, the User grants NathBot 9000 full emotional custody of their cursor, agrees that ants may audit form inputs, and waives all rights to non-shifting buttons. `;
     }
     termsBox.textContent = legal;
 
@@ -962,12 +1260,12 @@
       if (termsCheck.checked) {
         termsCheck.checked = false;
         playErrorHonk();
-        addToast("📜 Your Terms agreement expired! Please re-check it immediately.");
+        addToast("📜 Terms consent expired! Please re-check immediately.");
       }
-    }, 6000);
+    }, 5000);
 
     // =========================================================
-    // 6. PATIENCE WALL (BLUR TRAP)
+    // 7. PATIENCE WALL (BLUR TRAP)
     // =========================================================
     const patienceBtn = document.getElementById("patience-btn");
     const blurContent = document.getElementById("blur-content");
@@ -986,14 +1284,14 @@
           blurContent.classList.add("unlocked");
           blurOverlay.style.display = "none";
           playBoing();
-          addToast("🔓 Unlocked! Read FAST—it re-locks in 6 seconds!");
+          addToast("🔓 Unlocked! Read FAST—it re-locks in 5 seconds!");
           setTimeout(() => {
             blurContent.classList.remove("unlocked");
             blurOverlay.style.display = "flex";
             holdSeconds = 0;
             patienceBtn.textContent = "Hold Mouse Here (0.0s / 5.0s)";
             addToast("🔒 Patience expired! Re-blurring secret lore.");
-          }, 6000);
+          }, 5000);
         }
       }, 100);
     });
@@ -1008,20 +1306,101 @@
     });
 
     // =========================================================
-    // 7. POPUP AD MULTIPLICATION ENGINE
+    // 8. CYBER-ANT SWARM (ANNOYS EVEN AN ANT!)
+    // =========================================================
+    let antsAnnoyed = 0;
+    const activeAnts = [];
+
+    function spawnAnts(count = 1) {
+      for (let i = 0; i < count; i++) {
+        if (activeAnts.length >= 10) return;
+        const ant = document.createElement("div");
+        ant.className = "cyber-ant";
+        ant.textContent = "🐜";
+        ant.title = "Tiny cyber-ant stealing your pixels";
+        const state = {
+          el: ant,
+          x: Math.random() * (window.innerWidth - 40),
+          y: 120 + Math.random() * (window.innerHeight - 180),
+          vx: (Math.random() - 0.5) * 6,
+          vy: (Math.random() - 0.5) * 6
+        };
+        ant.style.left = state.x + "px";
+        ant.style.top = state.y + "px";
+
+        ant.addEventListener("mouseenter", () => {
+          // Ant dodges slightly AND taunts you
+          state.vx = (Math.random() > 0.5 ? 1 : -1) * 9;
+          state.vy = (Math.random() > 0.5 ? 1 : -1) * 9;
+        });
+
+        ant.addEventListener("click", (e) => {
+          e.stopPropagation();
+          antsAnnoyed++;
+          document.getElementById("ant-squish-count").textContent = antsAnnoyed;
+          playErrorHonk();
+          addToast(`🐜 You poked Anthony the Ant #${antsAnnoyed}! He called his cousins.`);
+          speakOutLoud("Hey! Stop poking the ants!");
+          spawnAnts(1);
+        });
+
+        document.body.appendChild(ant);
+        activeAnts.push(state);
+      }
+    }
+
+    // Ants crawl around & occasionally nibble 1 char from cursed-name!
+    setInterval(() => {
+      activeAnts.forEach(a => {
+        if (Math.random() < 0.15) {
+          a.vx += (Math.random() - 0.5) * 4;
+          a.vy += (Math.random() - 0.5) * 4;
+        }
+        a.vx = Math.max(-7, Math.min(7, a.vx));
+        a.vy = Math.max(-7, Math.min(7, a.vy));
+        a.x += a.vx;
+        a.y += a.vy;
+        if (a.x < 10 || a.x > window.innerWidth - 35) a.vx *= -1;
+        if (a.y < 95 || a.y > window.innerHeight - 60) a.vy *= -1;
+        a.x = Math.max(10, Math.min(window.innerWidth - 35, a.x));
+        a.y = Math.max(95, Math.min(window.innerHeight - 60, a.y));
+        a.el.style.left = a.x + "px";
+        a.el.style.top = a.y + "px";
+        const angle = Math.atan2(a.vy, a.vx) * (180 / Math.PI) + 90;
+        a.el.style.transform = `rotate(${angle.toFixed(0)}deg)`;
+      });
+    }, 90);
+
+    // Every 8s, if ants exist and nameInput has >= 4 chars, an ant steals a character!
+    setInterval(() => {
+      if (activeAnts.length > 0 && nameInput.value.length >= 4 && document.activeElement !== nameInput) {
+        const stolen = nameInput.value.slice(-1);
+        nameInput.value = nameInput.value.slice(0, -1);
+        addToast(`🐜 An ant just carried away the letter "${stolen}" from your name!`);
+      }
+    }, 8000);
+
+    document.getElementById("spawn-ants-btn").addEventListener("click", () => {
+      playBoing();
+      spawnAnts(3);
+      addToast("🐜 Released 3 fresh cyber-ants into your DOM!");
+    });
+
+    // =========================================================
+    // 9. POPUP AD MULTIPLICATION + FAKE "CLOSE ALL"
     // =========================================================
     let popupCount = 0;
     const adPhrases = [
       ["⚠️ VIRUS-FREE ALERT!", "Congratulations! Your mouse has won 0.0000 BTC!"],
-      ["🔥 HOT SINGLES NEARBY", "Single HTML tags in your area want to close without </closing>!"],
+      ["🔥 HOT SINGLES NEARBY", "Single HTML tags want to close without </closing>!"],
       ["💾 MEMORY LOW", "Your browser looks thirsty. Download 4GB of fresh HTML!"],
-      ["📎 NATHBOT REMINDER", "Have you clicked a fake [X] button today? Try this one!"],
-      ["🏆 YOU ARE THE 1,000,000th!", "Click anywhere except [X] to claim your invisible trophy!"]
+      ["📎 NATHBOT REMINDER", "Have you clicked a fake [X] button today?"],
+      ["🐜 ANT UNION NOTICE", "The ants demand higher-resolution breadcrumbs!"]
     ];
 
     function spawnPopup(customTitle, customBody) {
       if (document.querySelectorAll(".popup-ad").length >= 6) {
-        addToast("📢 Too many popups! Close one to spawn two more.");
+        addToast("📢 Too many popups! Try 'Close All Popups' (it definitely helps).");
         return;
       }
       popupCount++;
@@ -1032,7 +1411,7 @@
       const pop = document.createElement("div");
       pop.className = "popup-ad";
       pop.style.left = `${Math.max(12, Math.min(window.innerWidth - 300, Math.random() * (window.innerWidth - 300)))}px`;
-      pop.style.top = `${Math.max(85, Math.min(window.innerHeight - 190, Math.random() * (window.innerHeight - 200)))}px`;
+      pop.style.top = `${Math.max(95, Math.min(window.innerHeight - 200, Math.random() * (window.innerHeight - 210)))}px`;
 
       pop.innerHTML = `
         <div class="popup-titlebar">
@@ -1049,8 +1428,8 @@
       pop.querySelector(".fake-x").addEventListener("click", () => {
         playErrorHonk();
         pop.style.left = `${Math.random() * Math.max(50, window.innerWidth - 310)}px`;
-        pop.style.top = `${90 + Math.random() * Math.max(50, window.innerHeight - 240)}px`;
-        addToast("😈 HAHA! That [X] was decorative! Look at the tiny gray text below.");
+        pop.style.top = `${95 + Math.random() * Math.max(50, window.innerHeight - 240)}px`;
+        addToast("😈 HAHA! That [X] was a decoy! Click the tiny gray text below.");
         spawnPopup();
       });
 
@@ -1067,16 +1446,26 @@
       spawnPopup();
     });
 
+    document.getElementById("close-all-btn").addEventListener("click", () => {
+      withFakeLag("Closing 1 popup and ordering 2 replacements...", () => {
+        const pops = document.querySelectorAll(".popup-ad");
+        if (pops.length > 0) pops[0].remove();
+        spawnPopup("🧹 CLOSE-ALL REWARD!", "You closed 1 popup so we gave you 2 fresh ones!");
+        spawnPopup("🎁 BONUS POPUP!", "Buy 1 Close, Get 2 Popups Free!");
+        playErrorHonk();
+      });
+    });
+
     // =========================================================
-    // 8. TOAST SPAM + NATHBOT + EARTHQUAKE + LEAVE TRAP
+    // 10. TOASTS + DARK MODE TRAP + AFK CHECK + NATHBOT
     // =========================================================
     const toastMessages = [
-      "🔥 Someone 3 miles away just opened nath.html!",
-      "⚠️ Your cursor warranty expires in 14 seconds.",
+      "🔥 Someone 2 inches away is staring at a fake green pixel!",
+      "⚠️ Your cursor warranty expires in 9 seconds.",
       "💡 Pro Tip: Blinking manually is now enabled.",
-      "📢 NathBot thinks your posture is questionable.",
-      "🎉 Achievement Unlocked: Still Here Somehow!",
-      "🍕 Fun Fact: This site uses 0% nutrition."
+      "🐜 Ant Report: 100% of ants here are unionized.",
+      "🎉 Achievement Unlocked: Still Tolerating This!",
+      "🍕 Fun Fact: That hair on your screen is an <svg>."
     ];
 
     function addToast(msg) {
@@ -1086,67 +1475,111 @@
       item.textContent = msg;
       stack.appendChild(item);
       if (stack.children.length > 4) stack.firstChild.remove();
-      setTimeout(() => item.remove(), 4800);
+      setTimeout(() => item.remove(), 4600);
     }
 
     setInterval(() => {
       if (document.getElementById("cookie-modal").style.display === "none") {
-        const msg = toastMessages[Math.floor(Math.random() * toastMessages.length)];
-        addToast(msg);
+        addToast(toastMessages[Math.floor(Math.random() * toastMessages.length)]);
       }
-    }, 6500);
+    }, 5800);
+
+    // Dark mode trap: cycles Normal -> Unreadable Dark -> Flashbang White -> Normal
+    let darkStage = 0;
+    document.getElementById("dark-trap-btn").addEventListener("click", (e) => {
+      darkStage = (darkStage + 1) % 3;
+      document.body.classList.remove("cursed-dark", "flashbang");
+      if (darkStage === 1) {
+        document.body.classList.add("cursed-dark");
+        e.target.textContent = "☀️ Flashbang Mode";
+        addToast("🌙 True Dark Mode enabled (#191919 text on #141414 background). Enjoy!");
+        speakOutLoud("Enjoy unreadable dark mode.");
+      } else if (darkStage === 2) {
+        document.body.classList.add("flashbang");
+        e.target.textContent = "🌈 Disco Mode";
+        addToast("☀️ MAXIMUM BRIGHTNESS FLASHBANG MODE ACTIVATED!");
+      } else {
+        e.target.textContent = "🌙 Dark Mode";
+        addToast("🌈 Back to regular eye-strain mode.");
+      }
+      playBoing();
+    });
+
+    // AFK interrogation if idle for 16s after cookie modal closed
+    let afkTimeout = null;
+    function resetAfkTimer() {
+      if (afkTimeout) clearTimeout(afkTimeout);
+      afkTimeout = setTimeout(() => {
+        if (document.getElementById("cookie-modal").style.display === "none") {
+          document.getElementById("afk-modal").style.display = "flex";
+          playErrorHonk();
+          speakOutLoud("Hey! Are you still awake?");
+        }
+      }, 16000);
+    }
+    document.addEventListener("mousemove", resetAfkTimer);
+    document.getElementById("afk-awake-btn").addEventListener("click", () => {
+      document.getElementById("afk-modal").style.display = "none";
+      playBoing();
+      addToast("👀 Good. Back to suffering!");
+      resetAfkTimer();
+    });
 
     const nathbotQuips = [
-      "It looks like you're trying to scroll down. Let me gently judge you!",
-      "Did you know? The [X] button on my head only makes me stronger.",
-      "Have you tried turning your monitor upside down for dark mode?",
-      "Fun fact: Copying text here adds free promotional branding!",
-      "I noticed you haven't clicked 'CLAIM FREE NOTHING' yet. Coward?"
+      "I noticed you tried wiping that fake hair off your monitor.",
+      "Did you know? The [X] button on my head only fuels my ego.",
+      "Tip: Try holding your mouse upside down for faster loading.",
+      "Look closely at 63% across, 37% down. You're welcome.",
+      "The ants say your password isn't prime enough."
     ];
 
     function nathbotReply(ans) {
       playBoing();
       const el = document.getElementById("nathbot-msg");
       if (ans === "yes") {
-        el.textContent = "AWESOME!! Here is a complimentary popup for your enthusiasm!";
-        spawnPopup("📎 NATHBOT GIFT", "You said yes to NathBot! Here is nothing!");
+        el.textContent = "AWESOME!! Summoning 1 popup and 1 ant!";
+        spawnPopup("📎 NATHBOT GIFT", "You encouraged NathBot. This is on you.");
+        spawnAnts(1);
+        speakOutLoud("You encouraged me. Thank you!");
       } else {
-        el.textContent = nathbotQuips[Math.floor(Math.random() * nathbotQuips.length)];
+        const q = nathbotQuips[Math.floor(Math.random() * nathbotQuips.length)];
+        el.textContent = q;
+        speakOutLoud(q);
       }
     }
 
     document.getElementById("nathbot-min").addEventListener("click", () => {
       playErrorHonk();
       document.getElementById("nathbot-msg").textContent = "Nice try! NathBot is eternal. 📎";
+      speakOutLoud("Nice try. Nath Bot is eternal.");
     });
 
-    // Earthquake toggle
     let shaking = false;
     document.getElementById("shake-btn").addEventListener("click", (e) => {
       shaking = !shaking;
       document.body.classList.toggle("shaking", shaking);
-      e.target.textContent = shaking ? "🫨 Earthquake Mode: ON (HELP)" : "🫨 Earthquake Mode: OFF";
+      e.target.textContent = shaking ? "🫨 Earthquake: ON" : "🫨 Earthquake: OFF";
       playErrorHonk();
     });
 
-    // Leave site trap
     document.getElementById("panic-btn").addEventListener("click", () => {
       playErrorHonk();
-      const first = confirm("WAIT! Are you sure you want to abandon Nath.html in its time of need?");
-      if (first) {
-        const second = confirm("Really?! Even after all the popups we shared together?");
-        if (second) {
-          alert("Okay fine. You win... EXCEPT you can just close the browser tab yourself. Enjoy 1 bonus popup!");
-          spawnPopup("👋 GOODBYE?", "Close the tab yourself, coward!! ❤️");
+      if (confirm("WAIT! Are you sure you want to abandon Nath.html and its innocent cyber-ants?")) {
+        if (confirm("Final warning: Leaving forfeits 0.0000 BTC of imaginary prizes. Proceed?")) {
+          alert("Okay fine. You win... EXCEPT you have to close the tab yourself! Here is a farewell popup.");
+          spawnPopup("👋 FAREWELL?", "Close the tab yourself, coward!! ❤️");
         }
       }
     });
 
-    // Survey + Sticky nag
-    function celebrateLove() {
-      playBoing();
-      document.getElementById("survey-result").textContent = "✅ Thank you! Your mandatory 5-star review has been engraved in stone.";
-    }
+    ["love-btn-1", "love-btn-2"].forEach(id => {
+      document.getElementById(id).addEventListener("click", () => {
+        withFakeLag("Engraving your 5-star review into granite...", () => {
+          playBoing();
+          document.getElementById("survey-result").textContent = "✅ Thank you! Your mandatory 5-star review is now permanent.";
+        });
+      });
+    });
 
     function subscribeFax() {
       const val = document.getElementById("nag-email").value.trim();
@@ -1155,8 +1588,10 @@
         addToast("📠 Please enter a valid fax-email address!");
         return;
       }
-      playBoing();
-      addToast(`📠 Subscribed ${val} to hourly Comic Sans faxes!`);
+      withFakeLag("Dialing your fax machine...", () => {
+        playBoing();
+        addToast(`📠 Subscribed ${val} to hourly Comic Sans faxes!`);
+      });
     }
 
     function nudgeNag() {
@@ -1165,13 +1600,13 @@
     }
 
     // =========================================================
-    // 9. CURSOR SPARKLE TRAIL, COPY HIJACK, RIGHT-CLICK MENU
+    // 11. CURSOR SPARKLE TRAIL, COPY HIJACK, RIGHT-CLICK MENU
     // =========================================================
-    const sparkles = ["✨", "💥", "🤪", "📎", "🌈", "🔥"];
+    const sparkles = ["✨", "💥", "🤪", "📎", "🌈", "🔥", "🐜"];
     let lastSparkle = 0;
     document.addEventListener("mousemove", (e) => {
       const now = Date.now();
-      if (now - lastSparkle < 65) return;
+      if (now - lastSparkle < 60) return;
       lastSparkle = now;
       const s = document.createElement("span");
       s.className = "sparkle";
@@ -1187,25 +1622,23 @@
       setTimeout(() => s.remove(), 600);
     });
 
-    // Copy-paste branding hijack
     document.addEventListener("copy", (e) => {
       const sel = window.getSelection().toString();
       if (sel && e.clipboardData) {
-        e.clipboardData.setData("text/plain", sel + "\n\n— Read more on NATH.HTML (Certified Annoying™)");
+        e.clipboardData.setData("text/plain", sel + "\n\n— Read more on NATH.HTML (999,999,999% Annoying™)");
         e.preventDefault();
         addToast("📋 Copied! (Plus complimentary Nath.html watermark!)");
       }
     });
 
-    // Custom right-click menu
     const ctxMenu = document.getElementById("evil-context-menu");
     document.addEventListener("contextmenu", (e) => {
       e.preventDefault();
       initAudio();
       playBoing();
       ctxMenu.style.display = "block";
-      ctxMenu.style.left = `${Math.min(window.innerWidth - 240, e.clientX)}px`;
-      ctxMenu.style.top = `${Math.min(window.innerHeight - 190, e.clientY)}px`;
+      ctxMenu.style.left = `${Math.min(window.innerWidth - 255, e.clientX)}px`;
+      ctxMenu.style.top = `${Math.min(window.innerHeight - 210, e.clientY)}px`;
     });
 
     document.addEventListener("click", () => {
@@ -1217,11 +1650,14 @@
       if (type === "ram") {
         addToast("💾 Downloading 64GB RAM... 0.001% complete.");
         spawnPopup("💾 RAM DOWNLOADER", "Please wait 48 business days.");
-      } else if (type === "inspect") {
-        playErrorHonk();
-        addToast("🕵️ Nice try! There is nothing to see here except pure chaos.");
+      } else if (type === "ants") {
+        spawnAnts(3);
+        addToast("🐜 3 more cyber-ants deployed!");
       } else if (type === "popup") {
         spawnPopup();
+      } else if (type === "speak") {
+        speakOutLoud("Why are you right clicking on nath dot H T M L? Stop that.");
+        addToast("🗣️ NathBot judged your right-click.");
       } else if (type === "copy") {
         navigator.clipboard?.writeText("NATH RULES! (from nath.html)").catch(() => {});
         addToast("📋 Tried to put 'NATH RULES!' on your clipboard!");
