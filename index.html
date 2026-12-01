@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚠️ URGENT: WELCOME TO NATH.HTML (1 UNREAD MESSAGE) ⚠️</title>
+  <style>
+    :root {
+      --lime: #00ff00;
+      --hotpink: #ff00ff;
+      --yellow: #ffff00;
+      --cyan: #00ffff;
+      --red: #ff0000;
+    }
+
+    * {
+      box-sizing: border-box;
+      cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='24' font-size='24'>🤪</text></svg>") 12 12, wait;
+    }
+
+    @keyframes bgDisco {
+      0%   { background-position: 0% 50%; filter: hue-rotate(0deg); }
+      50%  { background-position: 100% 50%; filter: hue-rotate(45deg); }
+      100% { background-position: 0% 50%; filter: hue-rotate(0deg); }
+    }
+
+    @keyframes blinkHard {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes wobble {
+      0%, 100% { transform: rotate(-1.2deg) scale(1); }
+      50% { transform: rotate(1.2deg) scale(1.015); }
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-120%); }
+    }
+
+    @keyframes marqueeReverse {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(100%); }
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translate(0, 0); }
+      20% { transform: translate(-4px, 3px); }
+      40% { transform: translate(4px, -3px); }
+      60% { transform: translate(-3px, -2px); }
+      80% { transform: translate(3px, 2px); }
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Comic Sans MS", "Chalkboard SE", "Papyrus", cursive, sans-serif;
+      background: linear-gradient(124deg, #ff2400, #e81d1d, #e8b71d, #e3e81d, #1de840, #1ddde8, #2b1de8, #dd00f3);
+      background-size: 400% 400%;
+      animation: bgDisco 12s ease infinite;
+      color: #000080;
+      overflow-x: hidden;
+      min-height: 220vh;
+    }
+
+    body.shaking {
+      animation: bgDisco 12s ease infinite, shake 0.25s infinite;
+    }
+
+    /* Sticky obnoxious top header */
+    .top-mega-bar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: repeating-linear-gradient(45deg, #ff0, #ff0 12px, #000 12px, #000 24px);
+      padding: 6px;
+      border-bottom: 6px ridge var(--hotpink);
+    }
+
+    .top-inner {
+      background: #0000aa;
+      color: #ffff00;
+      padding: 8px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border: 3px dashed var(--lime);
+    }
+
+    .marquee-wrap {
+      overflow: hidden;
+      white-space: nowrap;
+      background: #000;
+      color: var(--lime);
+      border-top: 3px solid var(--cyan);
+      border-bottom: 3px solid var(--hotpink);
+      padding: 6px 0;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .marquee-text {
+      display: inline-block;
+      animation: marqueeScroll 11s linear infinite;
+    }
+
+    .marquee-text.reverse {
+      color: var(--hotpink);
+      animation: marqueeReverse 9s linear infinite;
+    }
+
+    .blink {
+      animation: blinkHard 0.65s infinite;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 24px auto;
+      padding: 18px;
+      background: rgba(255, 255, 210, 0.92);
+      border: 10px groove var(--hotpink);
+      box-shadow: 15px 15px 0px #00ff00, -10px -10px 0px #00ffff;
+      position: relative;
+    }
+
+    h1 {
+      font-family: "Papyrus", "Comic Sans MS", fantasy;
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      text-align: center;
+      color: #ff0000;
+      text-shadow: 3px 3px 0 #ffff00, 6px 6px 0 #00ffff, -2px -2px 0 #ff00ff;
+      animation: wobble 1.8s infinite;
+      margin: 10px 0;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .retro-badge {
+      background: #c0c0c0;
+      border: 3px outset #fff;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-family: "Courier New", monospace;
+      font-weight: bold;
+      color: #000;
+      box-shadow: 3px 3px 0 #000;
+    }
+
+    .card {
+      background: #fff;
+      border: 5px dotted #ff00aa;
+      padding: 16px;
+      margin: 22px 0;
+      position: relative;
+    }
+
+    .card:nth-child(even) {
+      background: #e0ffff;
+      border: 5px double #ff6600;
+      transform: rotate(0.4deg);
+    }
+
+    .card:nth-child(odd) {
+      transform: rotate(-0.4deg);
+    }
+
+    .btn-90s {
+      font-family: "Comic Sans MS", cursive;
+      font-weight: bold;
+      font-size: 15px;
+      padding: 10px 16px;
+      border: 4px outset #ffffff;
+      background: linear-gradient(180deg, #ffea00, #ff7700);
+      color: #000080;
+      text-shadow: 1px 1px #fff;
+      box-shadow: 4px 4px 0 #000;
+      transition: transform 0.08s;
+    }
+
+    .btn-90s:active {
+      border-style: inset;
+      transform: translate(2px, 2px);
+    }
+
+    .btn-runaway {
+      position: relative;
+      display: inline-block;
+      transition: transform 0.09s ease-out;
+      background: linear-gradient(180deg, #00ff66, #009933);
+      color: #fff;
+      text-shadow: 1px 1px #000;
+    }
+
+    /* Blurred paywall / reading tax */
+    .blur-trap {
+      position: relative;
+      padding: 18px;
+      background: #fff0f5;
+      border: 4px dashed red;
+      overflow: hidden;
+    }
+
+    .blur-content {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.3s;
+    }
+
+    .blur-content.unlocked {
+      filter: none;
+      user-select: text;
+    }
+
+    .blur-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 0, 0.72);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 12px;
+      z-index: 5;
+    }
+
+    /* Cookie Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      z-index: 5000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .cookie-modal {
+      background: #ffffcc;
+      border: 8px ridge #ff00ff;
+      max-width: 560px;
+      width: 100%;
+      padding: 20px;
+      box-shadow: 0 0 40px #00ff00;
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .cookie-list {
+      max-height: 150px;
+      overflow-y: scroll;
+      background: #fff;
+      border: 2px inset #888;
+      padding: 8px;
+      margin: 10px 0;
+      font-size: 13px;
+    }
+
+    /* Floating Popup Ads */
+    .popup-ad {
+      position: fixed;
+      width: 280px;
+      background: #c0c0c0;
+      border: 3px outset #fff;
+      box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.8);
+      z-index: 3000;
+      font-family: Tahoma, "MS Sans Serif", sans-serif;
+    }
+
+    .popup-titlebar {
+      background: linear-gradient(90deg, #000080, #1084d0);
+      color: #fff;
+      padding: 4px 6px;
+      font-size: 12px;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .popup-x {
+      background: #c0c0c0;
+      color: #000;
+      border: 2px outset #fff;
+      font-weight: bold;
+      font-size: 11px;
+      padding: 0 5px;
+    }
+
+    .popup-body {
+      padding: 10px;
+      font-size: 13px;
+      text-align: center;
+      background: #ffffe0;
+    }
+
+    /* NathBot Clippy */
+    #nathbot {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      width: 250px;
+      background: #ffffc8;
+      border: 3px solid #000;
+      border-radius: 14px;
+      padding: 12px;
+      z-index: 4000;
+      box-shadow: 5px 5px 0 #ff00ff;
+      font-size: 13px;
+    }
+
+    #nathbot-avatar {
+      font-size: 36px;
+      display: inline-block;
+      animation: spinSlow 6s linear infinite;
+    }
+
+    /* Toast spam */
+    #toast-stack {
+      position: fixed;
+      top: 86px;
+      left: 14px;
+      z-index: 3500;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 280px;
+      pointer-events: none;
+    }
+
+    .toast-item {
+      pointer-events: auto;
+      background: #111;
+      color: #0f0;
+      border: 2px solid #ff0;
+      padding: 8px 10px;
+      font-size: 12px;
+      box-shadow: 4px 4px 0 #ff00ff;
+    }
+
+    /* Custom right-click menu */
+    #evil-context-menu {
+      position: fixed;
+      display: none;
+      z-index: 9999;
+      background: #d4d0c8;
+      border: 2px outset #fff;
+      width: 230px;
+      box-shadow: 4px 4px 0 #000;
+      font-family: Tahoma, sans-serif;
+      font-size: 13px;
+    }
+
+    #evil-context-menu div {
+      padding: 7px 12px;
+      border-bottom: 1px solid #aaa;
+    }
+
+    #evil-context-menu div:hover {
+      background: #000080;
+      color: #fff;
+    }
+
+    /* Sparkle trail */
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9998;
+      font-size: 16px;
+      user-select: none;
+    }
+
+    /* Unhelpful progress bar */
+    .progress-outer {
+      width: 100%;
+      height: 26px;
+      background: #222;
+      border: 3px inset #999;
+      overflow: hidden;
+    }
+
+    .progress-inner {
+      height: 100%;
+      width: 99%;
+      background: repeating-linear-gradient(45deg, #0f0, #0f0 10px, #090 10px, #090 20px);
+      transition: width 0.4s;
+      color: #000;
+      font-weight: bold;
+      text-align: center;
+      line-height: 22px;
+      font-size: 12px;
+    }
+
+    .tiny-guilt {
+      font-size: 9px;
+      color: #b5b58a;
+      text-decoration: underline;
+      background: none;
+      border: none;
+      padding: 2px;
+    }
+
+    .terms-box {
+      height: 110px;
+      overflow-y: scroll;
+      background: #eee;
+      border: 2px inset #666;
+      padding: 8px;
+      font-size: 11px;
+      font-family: "Times New Roman", serif;
+    }
+
+    /* Fake sticky bottom newsletter bar */
+    .bottom-nag {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ff0055;
+      color: #ffff00;
+      border-top: 4px solid #00ffff;
+      padding: 8px 14px;
+      z-index: 2500;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP ANNOYING HEADER -->
+  <div class="top-mega-bar">
+    <div class="top-inner">
+      <div>
+        <span class="blink" style="background:red;color:white;padding:2px 6px;">LIVE</span>
+        <strong>NATH.HTML</strong> — <span id="visitor-readout">Visitor #0042069</span>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+        <button class="btn-90s" id="audio-toggle-btn" style="padding:4px 10px;font-size:12px;">
+          🔊 Sound: READY (Click Anywhere!)
+        </button>
+        <button class="btn-90s" id="shake-btn" style="padding:4px 10px;font-size:12px;">
+          🫨 Earthquake Mode: OFF
+        </button>
+        <button class="btn-90s" id="panic-btn" style="padding:4px 10px;font-size:12px;background:#ff3333;color:#fff;">
+          🚪 LEAVE SITE
+        </button>
+      </div>
+    </div>
+    <div class="marquee-wrap">
+      <div class="marquee-text">
+        🚨 BREAKING NEWS: YOU JUST VISITED NATH.HTML!! 🚨 BEST VIEWED ON A 1999 CRT MONITOR AT 640x480 🚨 DO NOT REFRESH OR NATH WILL BE SAD 🚨
+      </div>
+    </div>
+    <div class="marquee-wrap" style="background:#220033;">
+      <div class="marquee-text reverse">
+        ★ CONGRATULATIONS ★ YOU ARE TODAY'S LUCKY VISITOR TO EXPERIENCE MAXIMUM FRICTION ★ FREE NON-EXISTENT PRIZES INSIDE ★
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-stack"></div>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+    <h1>✨ WELCOME TO NATH.HTML ✨</h1>
+    <p style="text-align:center; font-size:18px; background:#ffff00; border:2px solid #000; padding:6px;">
+      The <strong>#1 Most Mildly Infuriating Single-File Website</strong> on Your Local Hard Drive!
+    </p>
+
+    <div class="badge-row">
+      <span class="retro-badge">🚧 UNDER CONSTRUCTION SINCE 1998</span>
+      <span class="retro-badge">👁️ <span id="watch-time">0</span>s WASTED HERE</span>
+      <span class="retro-badge">🖱️ <span id="click-count">0</span> CLICKS TAXED</span>
+      <span class="retro-badge" style="color:red;">🔥 99% CPU VIBES</span>
+    </div>
+
+    <!-- 1. NEVER-FINISHING DOWNLOAD -->
+    <div class="card">
+      <h2>⏳ Loading Your Personalized Experience...</h2>
+      <p>Please wait patiently while we download <strong>more pixels</strong> directly into your eyeballs:</p>
+      <div class="progress-outer">
+        <div class="progress-inner" id="fake-progress">99.4% — Almost there!!</div>
+      </div>
+      <p style="font-size:12px; margin-top:6px;">
+        Estimated time remaining: <strong id="eta-text">2 seconds</strong>
+        <button class="btn-90s" id="boost-btn" style="margin-left:8px; padding:3px 8px; font-size:12px;">⚡ Click to Speed Up</button>
+      </p>
+    </div>
+
+    <!-- 2. UNSOLVABLE ANNOYING FORM -->
+    <div class="card">
+      <h2>📝 Mandatory VIP Registration (Takes Only 45 Minutes!)</h2>
+      <p>To unlock <em>nothing</em>, please fill out Nath's ergonomically cursed form:</p>
+
+      <div style="margin-bottom:14px;">
+        <label><strong>1. Your Name</strong> (Every 3rd letter becomes "nath" for branding reasons):</label><br />
+        <input type="text" id="cursed-name" placeholder="Type your name..." style="width:100%; padding:8px; font-size:16px; border:3px inset #00f; background:#fffbe0;" />
+        <small id="name-snark" style="color:#b00;"></small>
+      </div>
+
+      <div style="margin-bottom:14px;">
+        <label><strong>2. Phone Number</strong> (Precision Slider Technology™):</label><br />
+        <input type="range" id="phone-slider" min="1000000000" max="9999999999" value="5550192834" style="width:100%;" />
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+          <span>Current Number: <strong id="phone-display" style="font-family:monospace; font-size:18px; background:#000; color:#0f0; padding:2px 8px;">(555) 019-2834</strong></span>
+          <div>
+            <button class="btn-90s" id="phone-minus" style="padding:2px 8px;">-1</button>
+            <button class="btn-90s" id="phone-plus" style="padding:2px 8px;">+1</button>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-bottom:14px;">
+        <label><strong>3. Birth Year</strong> (Sorted Alphabetically for Your Convenience):</label><br />
+        <select id="alpha-year" style="padding:6px; font-size:15px; width:100%;"></select>
+      </div>
+
+      <div style="margin-bottom:14px;">
+        <label><strong>4. Audio Volume</strong> (Gravity-Assisted Sliders Are The Future):</label><br />
+        <div style="display:flex; align-items:center; gap:10px;">
+          <input type="range" id="evil-volume" min="0" max="100" value="80" style="flex:1;" />
+          <span id="vol-label">80% (LOUD)</span>
+        </div>
+        <small style="color:#555;">Note: The volume slider misses being at 100% and slowly drifts back up.</small>
+      </div>
+
+      <div style="margin-bottom:14px;">
+        <label><strong>5. Terms &amp; Disservices</strong> (Must agree before checkbox evaporates):</label>
+        <div class="terms-box" id="terms-box"></div>
+        <label style="display:inline-flex; align-items:center; gap:6px; margin-top:6px;">
+          <input type="checkbox" id="terms-check" />
+          <span>I agree to donate 14% of my patience to Nath.html (auto-unchecks every 6 seconds)</span>
+        </label>
+      </div>
+
+      <div style="display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+        <button class="btn-90s btn-runaway" id="submit-runaway">🎁 CLAIM FREE NOTHING!</button>
+        <button class="btn-90s" id="spawn-popup-btn">📢 Spawn 1 More Annoying Popup</button>
+      </div>
+    </div>
+
+    <!-- 3. ARTIFICIALLY BLURRED ARTICLE -->
+    <div class="card">
+      <h2>📰 Exclusive Secret Lore About Nath.html</h2>
+      <div class="blur-trap">
+        <div class="blur-content" id="blur-content">
+          <p>
+            <strong>EXCLUSIVE REVELATION:</strong> You actually waited 8 whole seconds just to read this sentence!
+            Congratulations! Your reward is the knowledge that <code>nath.html</code> contains zero frameworks,
+            zero external assets, and 100% pure artisanal annoyance handcrafted in a single HTML file.
+            Wait... why are you still reading? The blur is coming back in 5 seconds unless you pay attention!
+          </p>
+        </div>
+        <div class="blur-overlay" id="blur-overlay">
+          <strong>🔒 PREMIUM CONTENT LOCKED BEHIND PATIENCE WALL</strong>
+          <p id="blur-timer-msg">Hold your mouse completely still on the button below for 5 seconds...</p>
+          <button class="btn-90s" id="patience-btn">Hold Mouse Here (0.0s / 5.0s)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. FAKE SURVEY / GUILT TRIP -->
+    <div class="card">
+      <h2>📊 Quick 1-Question Survey</h2>
+      <p>How much are you enjoying <strong>nath.html</strong> right now?</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button class="btn-90s" onclick="celebrateLove()">⭐⭐⭐⭐⭐ Life-Changing!</button>
+        <button class="btn-90s" onclick="celebrateLove()">💖 Best Site Ever!</button>
+        <button class="btn-90s btn-runaway" id="hate-btn">😡 I Hate This</button>
+      </div>
+      <p id="survey-result" style="font-weight:bold; color:#006600; margin-top:10px;"></p>
+    </div>
+
+    <div style="height:120px;"></div>
+  </div>
+
+  <!-- COOKIE CONSENT MODAL FROM HELL -->
+  <div class="modal-backdrop" id="cookie-modal">
+    <div class="cookie-modal">
+      <h2 style="margin-top:0; color:#cc0000;">🍪 WE VALUE YOUR PRIVACY (NOT REALLY)</h2>
+      <p>
+        <strong>nath.html</strong> and our <strong>8,412 imaginary ad partners</strong> would like to store cookies,
+        crumbs, vibes, and questionable UI choices in your session.
+      </p>
+      <div class="cookie-list" id="cookie-partners"></div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;">
+        <button class="btn-90s" id="accept-cookies-btn" style="font-size:18px; padding:12px 20px;">
+          ✅ ACCEPT ALL &amp; LET ME IN!
+        </button>
+        <button class="tiny-guilt" id="reject-cookies-btn">
+          Reject optional cookies (requires unchecking all 18 toggles above)
+        </button>
+      </div>
+      <p id="cookie-error" style="color:red; font-weight:bold; margin:8px 0 0 0;"></p>
+    </div>
+  </div>
+
+  <!-- NATHBOT ASSISTANT -->
+  <div id="nathbot">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div><span id="nathbot-avatar">📎</span> <strong>NathBot 9000</strong></div>
+      <button class="popup-x" id="nathbot-min" title="Close?">X</button>
+    </div>
+    <p id="nathbot-msg" style="margin:8px 0;">
+      Hi! It looks like you're trying to use a website. Would you like me to make that 40% harder?
+    </p>
+    <div style="display:flex; gap:6px;">
+      <button class="btn-90s" style="font-size:11px; padding:4px 8px;" onclick="nathbotReply('yes')">Yes please!</button>
+      <button class="btn-90s" style="font-size:11px; padding:4px 8px;" onclick="nathbotReply('no')">Go away</button>
+    </div>
+  </div>
+
+  <!-- STICKY BOTTOM NAG -->
+  <div class="bottom-nag" id="bottom-nag">
+    <span>📧 <strong>WAIT!</strong> Subscribe to Nath's hourly fax newsletter!</span>
+    <input type="email" id="nag-email" placeholder="your@faxmachine.com" style="padding:4px;" />
+    <button class="btn-90s" style="padding:4px 10px; font-size:12px;" onclick="subscribeFax()">SUBSCRIBE!</button>
+    <button class="tiny-guilt" style="color:#ff99bb;" onclick="nudgeNag()">No thanks, I prefer being uninformed and lonely</button>
+  </div>
+
+  <!-- CUSTOM EVIL CONTEXT MENU -->
+  <div id="evil-context-menu">
+    <div onclick="menuAction('ram')">💾 Download More RAM (Free!)</div>
+    <div onclick="menuAction('inspect')">🕵️ Inspect Nothing</div>
+    <div onclick="menuAction('popup')">🚨 Open Surprise Popup</div>
+    <div onclick="menuAction('copy')">📋 Copy "NATH RULES!"</div>
+    <div onclick="menuAction('close')" style="color:#888;">❌ Close This Menu</div>
+  </div>
+
+  <script>
+    // =========================================================
+    // 1. WEB AUDIO API NOISE GENERATOR (Zero external files)
+    // =========================================================
+    let audioCtx = null;
+    let audioUnlocked = false;
+    let audioMuted = false;
+    let volumeLevel = 0.8;
+    let ambientTimer = null;
+
+    function initAudio() {
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContext();
+      }
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+      if (!audioUnlocked) {
+        audioUnlocked = true;
+        updateAudioButton();
+        startAnnoyingJingle();
+      }
+    }
+
+    function updateAudioButton() {
+      const btn = document.getElementById("audio-toggle-btn");
+      if (!audioUnlocked) {
+        btn.textContent = "🔊 Sound: READY (Click Anywhere!)";
+      } else if (audioMuted) {
+        btn.textContent = "🔇 Sound: MUTED (Nath is crying)";
+      } else {
+        btn.textContent = `🔊 Sound: ON (${Math.round(volumeLevel * 100)}%)`;
+      }
+    }
+
+    function playTone(freq, duration = 0.12, type = "square", slideTo = null) {
+      if (audioMuted || !audioCtx || volumeLevel <= 0.01) return;
+      try {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        if (slideTo) {
+          osc.frequency.exponentialRampToValueAtTime(slideTo, audioCtx.currentTime + duration);
+        }
+        gain.gain.setValueAtTime(0.08 * volumeLevel, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (e) {}
+    }
+
+    function playBoing() {
+      playTone(220, 0.22, "sawtooth", 680);
+    }
+
+    function playErrorHonk() {
+      playTone(145, 0.25, "square", 110);
+      setTimeout(() => playTone(130, 0.25, "sawtooth", 95), 90);
+    }
+
+    function startAnnoyingJingle() {
+      if (ambientTimer) return;
+      const notes = [523, 659, 784, 659, 880, 784, 698, 587];
+      let i = 0;
+      ambientTimer = setInterval(() => {
+        if (!audioMuted && audioUnlocked && Math.random() < 0.75) {
+          playTone(notes[i % notes.length], 0.09, i % 2 === 0 ? "square" : "triangle");
+          i++;
+        }
+      }, 650);
+    }
+
+    // Unlock audio on first pointer interaction
+    document.addEventListener("pointerdown", () => initAudio(), { once: true });
+
+    let muteAttempts = 0;
+    document.getElementById("audio-toggle-btn").addEventListener("click", (e) => {
+      e.stopPropagation();
+      initAudio();
+      if (!audioMuted) {
+        muteAttempts++;
+        if (muteAttempts === 1) {
+          playErrorHonk();
+          addToast("🔇 Mute failed! Are you SURE you don't want free 8-bit jazz? Click again to confirm.");
+          return;
+        }
+        if (muteAttempts === 2) {
+          playErrorHonk();
+          addToast("🥺 Last chance! Click ONE more time if you really hate joy.");
+          return;
+        }
+        audioMuted = true;
+        addToast("🔇 Fine. Audio muted. You happy now?");
+      } else {
+        audioMuted = false;
+        muteAttempts = 0;
+        playBoing();
+        addToast("🔊 YAY! NOISE RESTORED!");
+      }
+      updateAudioButton();
+    });
+
+    // =========================================================
+    // 2. TAB TITLE CYCLING + CLICK COUNTER + TIME WASTED
+    // =========================================================
+    const titles = [
+      "⚠️ URGENT: NATH.HTML (1) ⚠️",
+      "👀 WE SEE YOU LOOKING",
+      "🔥 FREE NOTHING EXPIRING!!",
+      "🥺 COME BACK TO NATH.HTML",
+      "🚨 YOUR CURSOR NEEDS UPDATE"
+    ];
+    let titleIdx = 0;
+    setInterval(() => {
+      titleIdx = (titleIdx + 1) % titles.length;
+      document.title = document.hidden
+        ? "😭 DON'T LEAVE NATH.HTML!! (99+)"
+        : titles[titleIdx];
+    }, 1100);
+
+    let clicks = 0;
+    let secondsHere = 0;
+    document.addEventListener("click", () => {
+      clicks++;
+      document.getElementById("click-count").textContent = clicks;
+      playTone(300 + (clicks % 8) * 75, 0.07, "triangle");
+    });
+
+    setInterval(() => {
+      secondsHere++;
+      document.getElementById("watch-time").textContent = secondsHere;
+      const v = 42069 + secondsHere * 3 + Math.floor(Math.random() * 7);
+      document.getElementById("visitor-readout").textContent = `Visitor #00${v}`;
+    }, 1000);
+
+    // =========================================================
+    // 3. COOKIE CONSENT MODAL FROM HELL
+    // =========================================================
+    const partnerBox = document.getElementById("cookie-partners");
+    const partnerNames = [
+      "Big Brothas Analytics LLC", "Pixel Sniffers Inc.", "Nath's Cousin Dave",
+      "Unnecessary Retargeting Co.", "Aggressive Popups Worldwide", "Cookies For Breakfast Ltd.",
+      "AI Toaster Telemetry", "Mouse Jiggle Brokers", "Tab Hoarders Guild",
+      "Mandatory Vibes Network", "Font Licensing Police", "Marquee Revival Foundation",
+      "Keyboard Click Collectors", "Socks Without Pairs Corp.", "3AM Notification Syndicate",
+      "Infinite Scroll Conglomerate", "Fake Close Button Labs", "Comic Sans Preservation Society"
+    ];
+    partnerNames.forEach((name, idx) => {
+      const row = document.createElement("label");
+      row.style.display = "block";
+      row.innerHTML = `<input type="checkbox" class="partner-cb" checked data-idx="${idx}"> ${name} (Legitimate Interest™)`;
+      partnerBox.appendChild(row);
+    });
+
+    document.getElementById("accept-cookies-btn").addEventListener("click", () => {
+      initAudio();
+      playBoing();
+      document.getElementById("cookie-modal").style.display = "none";
+      addToast("🍪 Thank you! All 8,412 imaginary partners say hello!");
+      spawnPopup("🎉 WELCOME BONUS!", "You accepted cookies! Here is a complimentary popup!");
+    });
+
+    document.getElementById("reject-cookies-btn").addEventListener("click", () => {
+      initAudio();
+      const cbs = Array.from(document.querySelectorAll(".partner-cb"));
+      const stillChecked = cbs.filter(c => c.checked).length;
+      if (stillChecked > 0) {
+        playErrorHonk();
+        document.getElementById("cookie-error").textContent =
+          `❌ Error: ${stillChecked} partner(s) are STILL checked! Please uncheck every single one manually.`;
+      } else {
+        playBoing();
+        document.getElementById("cookie-modal").style.display = "none";
+        addToast("😤 Wow, you actually unchecked all 18. Respect. (We still track your vibes.)");
+      }
+    });
+
+    // =========================================================
+    // 4. RUNAWAY DODGING BUTTONS
+    // =========================================================
+    function makeRunaway(el) {
+      let tx = 0, ty = 0;
+      el.addEventListener("mouseenter", () => {
+        initAudio();
+        playBoing();
+        const dx = (Math.random() > 0.5 ? 1 : -1) * (90 + Math.random() * 110);
+        const dy = (Math.random() > 0.5 ? 1 : -1) * (40 + Math.random() * 70);
+        tx = Math.max(-180, Math.min(180, tx + dx));
+        ty = Math.max(-90, Math.min(90, ty + dy));
+        el.style.transform = `translate(${tx}px, ${ty}px) rotate(${(Math.random()*16 - 8).toFixed(1)}deg)`;
+      });
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        playErrorHonk();
+        addToast("😮 WAIT HOW DID YOU CLICK THAT?! Resetting button position out of spite.");
+        tx = 0; ty = 0;
+        el.style.transform = "translate(0,0)";
+      });
+    }
+    makeRunaway(document.getElementById("submit-runaway"));
+    makeRunaway(document.getElementById("hate-btn"));
+
+    // =========================================================
+    // 5. WORST UI CONTROLS
+    // =========================================================
+    // Fake progress bar that approaches 100% asymptotically
+    let prog = 99.4;
+    setInterval(() => {
+      prog += (100 - prog) * 0.05;
+      if (prog > 99.999) prog = 99.12;
+      document.getElementById("fake-progress").style.width = `${prog}%`;
+      document.getElementById("fake-progress").textContent = `${prog.toFixed(4)}% — Almost there!!`;
+    }, 500);
+
+    document.getElementById("boost-btn").addEventListener("click", () => {
+      prog = Math.max(12, prog - 17.5);
+      playErrorHonk();
+      document.getElementById("eta-text").textContent = `${Math.floor(Math.random() * 400 + 42)} minutes`;
+      addToast("⚡ Oops! Clicking Speed Up actually startled the progress bar backwards.");
+    });
+
+    // Cursed Name input
+    const nameInput = document.getElementById("cursed-name");
+    let rawCount = 0;
+    nameInput.addEventListener("input", () => {
+      rawCount++;
+      if (rawCount % 4 === 0) {
+        nameInput.value += "nath";
+        document.getElementById("name-snark").textContent = "Auto-corrected for optimal Nathness™!";
+        playBoing();
+      } else {
+        document.getElementById("name-snark").textContent = "";
+      }
+    });
+
+    // Phone slider + +/- 1
+    const phoneSlider = document.getElementById("phone-slider");
+    const phoneDisplay = document.getElementById("phone-display");
+    function renderPhone() {
+      const s = String(phoneSlider.value).padStart(10, "0");
+      phoneDisplay.textContent = `(${s.slice(0,3)}) ${s.slice(3,6)}-${s.slice(6)}`;
+    }
+    phoneSlider.addEventListener("input", renderPhone);
+    document.getElementById("phone-minus").addEventListener("click", () => {
+      phoneSlider.value = Number(phoneSlider.value) - 1;
+      renderPhone();
+    });
+    document.getElementById("phone-plus").addEventListener("click", () => {
+      phoneSlider.value = Number(phoneSlider.value) + 1;
+      renderPhone();
+    });
+
+    // Alphabetical Birth Years (1940-2026)
+    const yearSelect = document.getElementById("alpha-year");
+    const ones = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"];
+    const teens = ["Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen"];
+    const tens = ["", "", "Twenty", "Thirty", "Forty", "Fifty", "Sixty", "Seventy", "Eighty", "Ninety"];
+    function yearWords(y) {
+      if (y < 2000) {
+        const tail = y - 1900;
+        const w = tail < 20 ? (tail < 10 ? ones[tail] : teens[tail - 10]) : tens[Math.floor(tail / 10)] + (tail % 10 ? "-" + ones[tail % 10] : "");
+        return `Nineteen ${w}`;
+      }
+      const tail = y - 2000;
+      if (tail === 0) return "Two Thousand";
+      const w = tail < 10 ? ones[tail] : (tail < 20 ? teens[tail - 10] : tens[Math.floor(tail / 10)] + (tail % 10 ? "-" + ones[tail % 10] : ""));
+      return `Two Thousand ${w}`;
+    }
+    const years = [];
+    for (let y = 1940; y <= 2026; y++) years.push({ y, label: `${yearWords(y)} (${y})` });
+    years.sort((a, b) => a.label.localeCompare(b.label));
+    years.forEach(item => {
+      const opt = document.createElement("option");
+      opt.value = item.y;
+      opt.textContent = item.label;
+      yearSelect.appendChild(opt);
+    });
+
+    // Rebellious Volume Slider
+    const volSlider = document.getElementById("evil-volume");
+    const volLabel = document.getElementById("vol-label");
+    volSlider.addEventListener("input", () => {
+      volumeLevel = Number(volSlider.value) / 100;
+      volLabel.textContent = `${volSlider.value}% ${volSlider.value > 70 ? "(LOUD)" : "(TOO QUIET!)"}`;
+      updateAudioButton();
+    });
+    setInterval(() => {
+      let cur = Number(volSlider.value);
+      if (cur < 92) {
+        cur += 2;
+        volSlider.value = cur;
+        volumeLevel = cur / 100;
+        volLabel.textContent = `${cur}% (CREEPING UP...)`;
+        updateAudioButton();
+      }
+    }, 1800);
+
+    // Terms & Conditions text + auto-unchecking checkbox
+    const termsBox = document.getElementById("terms-box");
+    let legal = "";
+    for (let i = 1; i <= 45; i++) {
+      legal += `SECTION ${i}.${i * 7}: By breathing within 10 meters of nath.html, the User agrees that Comic Sans is objectively superior to Helvetica, waives all rights to normal-sized Close buttons, and acknowledges that NathBot 9000 may offer unsolicited advice at any hour. `;
+    }
+    termsBox.textContent = legal;
+
+    const termsCheck = document.getElementById("terms-check");
+    setInterval(() => {
+      if (termsCheck.checked) {
+        termsCheck.checked = false;
+        playErrorHonk();
+        addToast("📜 Your Terms agreement expired! Please re-check it immediately.");
+      }
+    }, 6000);
+
+    // =========================================================
+    // 6. PATIENCE WALL (BLUR TRAP)
+    // =========================================================
+    const patienceBtn = document.getElementById("patience-btn");
+    const blurContent = document.getElementById("blur-content");
+    const blurOverlay = document.getElementById("blur-overlay");
+    let holdSeconds = 0;
+    let holdTimer = null;
+
+    patienceBtn.addEventListener("mouseenter", () => {
+      if (holdTimer) clearInterval(holdTimer);
+      holdTimer = setInterval(() => {
+        holdSeconds += 0.1;
+        patienceBtn.textContent = `Hold Mouse Here (${holdSeconds.toFixed(1)}s / 5.0s)`;
+        if (holdSeconds >= 5.0) {
+          clearInterval(holdTimer);
+          holdTimer = null;
+          blurContent.classList.add("unlocked");
+          blurOverlay.style.display = "none";
+          playBoing();
+          addToast("🔓 Unlocked! Read FAST—it re-locks in 6 seconds!");
+          setTimeout(() => {
+            blurContent.classList.remove("unlocked");
+            blurOverlay.style.display = "flex";
+            holdSeconds = 0;
+            patienceBtn.textContent = "Hold Mouse Here (0.0s / 5.0s)";
+            addToast("🔒 Patience expired! Re-blurring secret lore.");
+          }, 6000);
+        }
+      }, 100);
+    });
+
+    patienceBtn.addEventListener("mouseleave", () => {
+      if (holdTimer) {
+        clearInterval(holdTimer);
+        holdTimer = null;
+        holdSeconds = 0;
+        patienceBtn.textContent = "Hold Mouse Here (0.0s / 5.0s) — YOU MOVED!";
+      }
+    });
+
+    // =========================================================
+    // 7. POPUP AD MULTIPLICATION ENGINE
+    // =========================================================
+    let popupCount = 0;
+    const adPhrases = [
+      ["⚠️ VIRUS-FREE ALERT!", "Congratulations! Your mouse has won 0.0000 BTC!"],
+      ["🔥 HOT SINGLES NEARBY", "Single HTML tags in your area want to close without </closing>!"],
+      ["💾 MEMORY LOW", "Your browser looks thirsty. Download 4GB of fresh HTML!"],
+      ["📎 NATHBOT REMINDER", "Have you clicked a fake [X] button today? Try this one!"],
+      ["🏆 YOU ARE THE 1,000,000th!", "Click anywhere except [X] to claim your invisible trophy!"]
+    ];
+
+    function spawnPopup(customTitle, customBody) {
+      if (document.querySelectorAll(".popup-ad").length >= 6) {
+        addToast("📢 Too many popups! Close one to spawn two more.");
+        return;
+      }
+      popupCount++;
+      const pick = adPhrases[popupCount % adPhrases.length];
+      const title = customTitle || pick[0];
+      const body = customBody || pick[1];
+
+      const pop = document.createElement("div");
+      pop.className = "popup-ad";
+      pop.style.left = `${Math.max(12, Math.min(window.innerWidth - 300, Math.random() * (window.innerWidth - 300)))}px`;
+      pop.style.top = `${Math.max(85, Math.min(window.innerHeight - 190, Math.random() * (window.innerHeight - 200)))}px`;
+
+      pop.innerHTML = `
+        <div class="popup-titlebar">
+          <span>${title}</span>
+          <button class="popup-x fake-x" title="Definitely closes this">[X]</button>
+        </div>
+        <div class="popup-body">
+          <p style="margin:4px 0 10px 0;"><strong>${body}</strong></p>
+          <button class="btn-90s" style="font-size:12px; padding:5px 10px;">CLAIM NOW!!</button><br/>
+          <button class="tiny-guilt real-close" style="margin-top:8px; color:#888;">actually close this tiny window</button>
+        </div>
+      `;
+
+      pop.querySelector(".fake-x").addEventListener("click", () => {
+        playErrorHonk();
+        pop.style.left = `${Math.random() * Math.max(50, window.innerWidth - 310)}px`;
+        pop.style.top = `${90 + Math.random() * Math.max(50, window.innerHeight - 240)}px`;
+        addToast("😈 HAHA! That [X] was decorative! Look at the tiny gray text below.");
+        spawnPopup();
+      });
+
+      pop.querySelector(".real-close").addEventListener("click", () => {
+        playBoing();
+        pop.remove();
+      });
+
+      document.body.appendChild(pop);
+    }
+
+    document.getElementById("spawn-popup-btn").addEventListener("click", () => {
+      playBoing();
+      spawnPopup();
+    });
+
+    // =========================================================
+    // 8. TOAST SPAM + NATHBOT + EARTHQUAKE + LEAVE TRAP
+    // =========================================================
+    const toastMessages = [
+      "🔥 Someone 3 miles away just opened nath.html!",
+      "⚠️ Your cursor warranty expires in 14 seconds.",
+      "💡 Pro Tip: Blinking manually is now enabled.",
+      "📢 NathBot thinks your posture is questionable.",
+      "🎉 Achievement Unlocked: Still Here Somehow!",
+      "🍕 Fun Fact: This site uses 0% nutrition."
+    ];
+
+    function addToast(msg) {
+      const stack = document.getElementById("toast-stack");
+      const item = document.createElement("div");
+      item.className = "toast-item";
+      item.textContent = msg;
+      stack.appendChild(item);
+      if (stack.children.length > 4) stack.firstChild.remove();
+      setTimeout(() => item.remove(), 4800);
+    }
+
+    setInterval(() => {
+      if (document.getElementById("cookie-modal").style.display === "none") {
+        const msg = toastMessages[Math.floor(Math.random() * toastMessages.length)];
+        addToast(msg);
+      }
+    }, 6500);
+
+    const nathbotQuips = [
+      "It looks like you're trying to scroll down. Let me gently judge you!",
+      "Did you know? The [X] button on my head only makes me stronger.",
+      "Have you tried turning your monitor upside down for dark mode?",
+      "Fun fact: Copying text here adds free promotional branding!",
+      "I noticed you haven't clicked 'CLAIM FREE NOTHING' yet. Coward?"
+    ];
+
+    function nathbotReply(ans) {
+      playBoing();
+      const el = document.getElementById("nathbot-msg");
+      if (ans === "yes") {
+        el.textContent = "AWESOME!! Here is a complimentary popup for your enthusiasm!";
+        spawnPopup("📎 NATHBOT GIFT", "You said yes to NathBot! Here is nothing!");
+      } else {
+        el.textContent = nathbotQuips[Math.floor(Math.random() * nathbotQuips.length)];
+      }
+    }
+
+    document.getElementById("nathbot-min").addEventListener("click", () => {
+      playErrorHonk();
+      document.getElementById("nathbot-msg").textContent = "Nice try! NathBot is eternal. 📎";
+    });
+
+    // Earthquake toggle
+    let shaking = false;
+    document.getElementById("shake-btn").addEventListener("click", (e) => {
+      shaking = !shaking;
+      document.body.classList.toggle("shaking", shaking);
+      e.target.textContent = shaking ? "🫨 Earthquake Mode: ON (HELP)" : "🫨 Earthquake Mode: OFF";
+      playErrorHonk();
+    });
+
+    // Leave site trap
+    document.getElementById("panic-btn").addEventListener("click", () => {
+      playErrorHonk();
+      const first = confirm("WAIT! Are you sure you want to abandon Nath.html in its time of need?");
+      if (first) {
+        const second = confirm("Really?! Even after all the popups we shared together?");
+        if (second) {
+          alert("Okay fine. You win... EXCEPT you can just close the browser tab yourself. Enjoy 1 bonus popup!");
+          spawnPopup("👋 GOODBYE?", "Close the tab yourself, coward!! ❤️");
+        }
+      }
+    });
+
+    // Survey + Sticky nag
+    function celebrateLove() {
+      playBoing();
+      document.getElementById("survey-result").textContent = "✅ Thank you! Your mandatory 5-star review has been engraved in stone.";
+    }
+
+    function subscribeFax() {
+      const val = document.getElementById("nag-email").value.trim();
+      if (!val) {
+        playErrorHonk();
+        addToast("📠 Please enter a valid fax-email address!");
+        return;
+      }
+      playBoing();
+      addToast(`📠 Subscribed ${val} to hourly Comic Sans faxes!`);
+    }
+
+    function nudgeNag() {
+      playErrorHonk();
+      addToast("😢 Wow. Fine. The pink bar stays anyway.");
+    }
+
+    // =========================================================
+    // 9. CURSOR SPARKLE TRAIL, COPY HIJACK, RIGHT-CLICK MENU
+    // =========================================================
+    const sparkles = ["✨", "💥", "🤪", "📎", "🌈", "🔥"];
+    let lastSparkle = 0;
+    document.addEventListener("mousemove", (e) => {
+      const now = Date.now();
+      if (now - lastSparkle < 65) return;
+      lastSparkle = now;
+      const s = document.createElement("span");
+      s.className = "sparkle";
+      s.textContent = sparkles[Math.floor(Math.random() * sparkles.length)];
+      s.style.left = `${e.clientX + 8}px`;
+      s.style.top = `${e.clientY + 8}px`;
+      document.body.appendChild(s);
+      setTimeout(() => {
+        s.style.transition = "all 0.55s ease-out";
+        s.style.opacity = "0";
+        s.style.transform = `translateY(-24px) scale(0.4)`;
+      }, 20);
+      setTimeout(() => s.remove(), 600);
+    });
+
+    // Copy-paste branding hijack
+    document.addEventListener("copy", (e) => {
+      const sel = window.getSelection().toString();
+      if (sel && e.clipboardData) {
+        e.clipboardData.setData("text/plain", sel + "\n\n— Read more on NATH.HTML (Certified Annoying™)");
+        e.preventDefault();
+        addToast("📋 Copied! (Plus complimentary Nath.html watermark!)");
+      }
+    });
+
+    // Custom right-click menu
+    const ctxMenu = document.getElementById("evil-context-menu");
+    document.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      initAudio();
+      playBoing();
+      ctxMenu.style.display = "block";
+      ctxMenu.style.left = `${Math.min(window.innerWidth - 240, e.clientX)}px`;
+      ctxMenu.style.top = `${Math.min(window.innerHeight - 190, e.clientY)}px`;
+    });
+
+    document.addEventListener("click", () => {
+      ctxMenu.style.display = "none";
+    });
+
+    function menuAction(type) {
+      ctxMenu.style.display = "none";
+      if (type === "ram") {
+        addToast("💾 Downloading 64GB RAM... 0.001% complete.");
+        spawnPopup("💾 RAM DOWNLOADER", "Please wait 48 business days.");
+      } else if (type === "inspect") {
+        playErrorHonk();
+        addToast("🕵️ Nice try! There is nothing to see here except pure chaos.");
+      } else if (type === "popup") {
+        spawnPopup();
+      } else if (type === "copy") {
+        navigator.clipboard?.writeText("NATH RULES! (from nath.html)").catch(() => {});
+        addToast("📋 Tried to put 'NATH RULES!' on your clipboard!");
+      }
+    }
+  </script>
+</body>
+</html>
